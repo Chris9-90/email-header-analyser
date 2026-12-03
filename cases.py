@@ -7,7 +7,8 @@ hash of the exact evidence analysed, and an audit log, which supports the chain 
 import hashlib
 import json
 import sqlite3
-from datetime import datetime, timezone
+from collections import Counter
+from datetime import datetime, timedelta, timezone
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS cases (
@@ -118,6 +119,33 @@ class CaseStore:
             args = (f"%{search}%",) * 4
         with self._conn() as c:
             return [dict(r) for r in c.execute(sql + " ORDER BY id DESC", args)]
+
+    def stats(self, weeks=8, top=8, today=None):
+        """Summary figures for the charts on the cases page."""
+        today = today or datetime.now(timezone.utc).date()
+        this_monday = today - timedelta(days=today.weekday())
+        per_week = {this_monday - timedelta(weeks=i): 0 for i in reversed(range(weeks))}
+        levels = {"high": 0, "medium": 0, "low": 0}
+        flags = Counter()
+        with self._conn() as c:
+            rows = c.execute("SELECT created_at, level, result_json FROM cases").fetchall()
+        for row in rows:
+            day = datetime.strptime(row["created_at"][:10], "%Y-%m-%d").date()
+            monday = day - timedelta(days=day.weekday())
+            if monday in per_week:
+                per_week[monday] += 1
+            levels[row["level"]] = levels.get(row["level"], 0) + 1
+            findings = _from_json(row["result_json"])["risk"]["findings"]
+            # Count each red flag once per case; low-severity notes aren't red flags
+            flags.update({f["title"] for f in findings if f["severity"] != "low"})
+        ranked = sorted(flags.items(), key=lambda kv: (-kv[1], kv[0]))[:top]
+        return {
+            "total": len(rows),
+            "levels": levels,
+            "weeks": [{"label": f"{d.day} {d:%b}", "count": n} for d, n in per_week.items()],
+            "week_max": max(per_week.values(), default=0),
+            "flags": [{"title": t, "count": n} for t, n in ranked],
+        }
 
     def get_evidence(self, case_id):
         with self._conn() as c:

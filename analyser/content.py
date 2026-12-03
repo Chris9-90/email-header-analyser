@@ -1,23 +1,13 @@
 """Analyse the body of a full email: links, attachments and pressure language."""
 
 import email
+import html as htmllib
 import re
 from email import policy
 
 from .attachments import inspect_attachment
 from .links import analyse_links
-
-PRESSURE_PHRASES = [
-    "urgent", "immediately", "within 24 hours", "within 48 hours", "suspended", "will be closed",
-    "will be blocked", "verify your", "confirm your", "update your", "unusual activity",
-    "unauthorised", "unauthorized", "final notice", "action required", "click here", "login",
-    "log in", "password", "pin", "otp", "security alert", "limited time", "you have won", "refund",
-    # Lures seen in real phishing/scam collections
-    "free spins", "bonus", "claim", "withdraw", "reward", "prize", "winner", "congratulations",
-    "bitcoin", "crypto", "wallet", "overdue", "unpaid", "payment failed", "gift card", "expire",
-    "expired", "deactivated", "locked", "last chance", "act now",
-]
-
+from .phrases import find_pressure_phrases
 
 def has_body(raw):
     text = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else raw
@@ -27,7 +17,8 @@ def has_body(raw):
 
 def _html_to_text(html):
     html = re.sub(r"(?is)<(script|style).*?</\1>", " ", html)
-    return " ".join(re.sub(r"<[^>]+>", " ", html).split())
+    text = htmllib.unescape(re.sub(r"<[^>]+>", " ", html))  # &eacute; -> é
+    return " ".join(text.split())
 
 
 def analyse_content(raw, sender_domain=None, subject=None):
@@ -57,8 +48,8 @@ def analyse_content(raw, sender_domain=None, subject=None):
 
     links = analyse_links(text_parts, html_parts, sender_domain)
 
-    visible = " ".join(text_parts + [_html_to_text(h) for h in html_parts] + [subject or ""]).lower()
-    pressure = [p for p in PRESSURE_PHRASES if re.search(rf"\b{re.escape(p)}\b", visible)]
+    visible = " ".join(text_parts + [_html_to_text(h) for h in html_parts] + [subject or ""])
+    pressure = find_pressure_phrases(visible)
 
     preview = " ".join((text_parts[0] if text_parts else _html_to_text(html_parts[0]) if html_parts else "").split())
     return {

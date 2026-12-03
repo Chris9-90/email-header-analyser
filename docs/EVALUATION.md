@@ -34,6 +34,20 @@ and per-email scores in [`eval-run2-improved.csv`](eval-run2-improved.csv).
 | Phishing pages hosted on free services (Firebase, IPFS, Glitch, Netlify, etc.) | New link check for abused hosting services |
 | Scam lures ("free spins", "claim", "withdraw", "crypto") were not recognised | Lure phrases added to the pressure-language check |
 
+## Run 3: non-English pressure phrases
+
+Portuguese, Spanish, French and German phrases were added, matching now ignores accents and line
+breaks, and HTML entities such as `&eacute;` are decoded. Same 1,000 emails, offline mode.
+
+| Version | Flagged ≥ 20 | Scored ≥ 50 | Average score |
+|---|---|---|---|
+| Run 2 | 77.7% | 31.7% | 36.2 |
+| Run 3 | **78.0%** | **32.4%** | 36.6 |
+
+42 emails scored higher and none scored lower; 3 moved up to *Suspicious* or worse and 7 to
+*Likely phishing*. The gain is small. The effect on false positives has not been measured.
+The per-email files linked above are from Run 2.
+
 ## Limitations (important for the report)
 
 - **False positives are not measured yet.** Phishing Pot only contains phishing, so this evaluation
@@ -42,8 +56,8 @@ and per-email scores in [`eval-run2-improved.csv`](eval-run2-improved.csv).
 - **Spam from the scammer's own domain.** Many emails in the collection are casino/crypto spam sent from
   domains the scammer controls, which pass SPF, DKIM and DMARC. Header checks can't catch these; only
   content checks can, and those are rule-based, not machine learning.
-- **Language.** Pressure-word checks are English-only; Phishing Pot contains Portuguese, German, French
-  and other languages.
+- **Language.** Pressure-word checks cover English, Portuguese, Spanish, French and German only, and a
+  fixed phrase list misses rewording.
 - **Anonymisation.** Phishing Pot replaces victim addresses with `phishing@pot`, which slightly changes headers.
 - **Offline mode.** IP reputation and live DNS checks were off. In online mode some scores would be higher.
 

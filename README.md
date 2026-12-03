@@ -51,6 +51,7 @@ analyser/
   links.py              Link extraction + checks (lookalikes, text/destination mismatch, IPs, shorteners)
   attachments.py        Attachment inspection: magic bytes, double extensions, macros, ZIP contents, hashes
 tools/make_sample.py    Rebuilds samples/phishing-full.eml (harmless dummy attachments)
+  phrases.py            Pressure and lure phrases by language
   scoring.py            Rule-based risk score with explanations
 templates/              Jinja2 HTML pages (index, report)
 static/style.css        Styling
@@ -77,7 +78,7 @@ tests/                  pytest tests
 | Dangerous attachment (double extension, executable, macros, disguised type) | 30 |
 | Deceptive link (lookalike domain, text shows another site, IP address, '@' trick) | 25 |
 | Suspicious link only (shortener, punycode) | 10 |
-| Pressure / urgency language (3+ phrases like "suspended", "within 24 hours") | 10 |
+| Pressure / urgency language (3+ phrases like "suspended", "within 24 hours"; English, Portuguese, Spanish, French, German) | 10 |
 | Return-Path domain differs from From | 10 |
 | No Received headers | 10 |
 | Message-ID from another domain | 5 |
@@ -96,6 +97,8 @@ tests/                  pytest tests
 - **DNS control check:** before trusting "missing record" results, the tool confirms it can see
   gmail.com's MX records. On a network that filters DNS the check is skipped instead of raising false alarms.
 
+The **Cases** page shows totals by risk level, cases per week and the most common red flags.
+
 ## Evaluating accuracy
 
 ```bash
@@ -105,8 +108,8 @@ python evaluate.py --online     # include IP lookups and live DNS
 Writes `results/results.md` (confusion matrix, accuracy, precision, recall, F1, false positive rate,
 threshold comparison, misclassified emails) and `results/results.csv`.
 
-On 1,000 real phishing emails from the public Phishing Pot collection, the tool flags **77.7%** as at
-least *Suspicious* and **31.7%** as *Likely phishing* (offline). See docs/EVALUATION.md.
+On 1,000 real phishing emails from the public Phishing Pot collection, the tool flags **78.0%** as at
+least *Suspicious* and **32.4%** as *Likely phishing* (offline). See docs/EVALUATION.md.
 
 ## Routes
 | Route | Purpose |
@@ -133,6 +136,4 @@ least *Suspicious* and **31.7%** as *Likely phishing* (offline). See docs/EVALUA
 
 ## Next steps (roadmap)
 - Measure false positives on a set of real legitimate emails and pick the final threshold
-- Non-English pressure phrases
-- Charts on the cases page (cases per week, common red flags)
 - Persistent database (PostgreSQL) for a permanent online deployment

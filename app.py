@@ -273,7 +273,8 @@ def analyse_view():
 @app.route("/cases")
 def cases_list():
     q = request.args.get("q", "").strip()
-    return render_template("cases.html", cases=store().list(q or None), q=q)
+    return render_template("cases.html", cases=store().list(q or None), q=q,
+                           stats=None if q else store().stats())
 
 
 @app.route("/cases/<int:case_id>")

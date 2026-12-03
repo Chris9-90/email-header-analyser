@@ -1,6 +1,48 @@
 {% extends "base.html" %}
 {% block title %}Cases · Email Header Analyser{% endblock %}
 {% block content %}
+{% if stats and stats.total %}
+<section class="tiles">
+  <div class="card tile"><div class="tile-label">All cases</div><div class="tile-num">{{ stats.total }}</div></div>
+  {% for level, label in [("high", "Likely phishing"), ("medium", "Suspicious"), ("low", "Low risk")] %}
+  <div class="card tile">
+    <div class="tile-label"><span class="dot {{ level }}"></span>{{ label }}</div>
+    <div class="tile-num">{{ stats.levels[level] }}</div>
+  </div>
+  {% endfor %}
+</section>
+<div class="grid">
+  <section class="card">
+    <h2>Cases per week</h2>
+    <ul class="columns">
+      {% for w in stats.weeks %}
+      <li title="Week of {{ w.label }}: {{ w.count }} case(s)">
+        <span class="col-value">{{ w.count or "" }}</span>
+        <span class="col-track"><span class="col-bar" style="height: {{ (100 * w.count / stats.week_max) if stats.week_max else 0 }}%"></span></span>
+        <span class="col-label">{{ w.label }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="note">Last {{ stats.weeks|length }} weeks, by week starting Monday (UTC).</p>
+  </section>
+  <section class="card">
+    <h2>Common red flags</h2>
+    {% if stats.flags %}
+    <ul class="bars">
+      {% for f in stats.flags %}
+      <li title="{{ f.title }}: {{ f.count }} of {{ stats.total }} case(s)">
+        <div class="bar-head"><span>{{ f.title }}</span><span>{{ f.count }}</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width: {{ 100 * f.count / stats.total }}%"></div></div>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="note">Number of cases showing each flag. A full bar means every case.</p>
+    {% else %}
+    <p class="muted">No red flags found in any case yet.</p>
+    {% endif %}
+  </section>
+</div>
+{% endif %}
 <section class="card">
   <div class="row-between">
     <h1>Case history</h1>
