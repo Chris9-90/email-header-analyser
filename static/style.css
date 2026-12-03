@@ -4,9 +4,11 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
-.topbar { display: flex; align-items: center; gap: 12px; padding: 14px 24px; border-bottom: 1px solid var(--line); background: #0b1222; }
-.brand { color: var(--text); font-weight: 700; text-decoration: none; font-size: 1.1rem; }
-.tag { font-size: .75rem; color: var(--muted); border: 1px solid var(--line); padding: 2px 8px; border-radius: 99px; }
+.topbar { border-bottom: 1px solid var(--line); background: #0b1222; }
+.topbar-inner { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 24px; max-width: 1000px; margin: 0 auto; padding: 12px 16px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; text-decoration: none; font-size: 1.05rem; line-height: 1.25; }
+.brand small { display: block; color: var(--muted); font-weight: 400; font-size: .75rem; }
+.brand-icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: var(--accent); font-size: 1.2rem; }
 .container { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; margin-bottom: 18px; }
 h1 { margin: 0 0 6px; font-size: 1.5rem; } h2 { margin: 0 0 12px; font-size: 1.1rem; }
@@ -60,9 +62,10 @@ pre { background: #0b1222; padding: 10px; border-radius: 6px; white-space: pre-w
 .footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 24px; }
 
 /* --- Week 2 --- */
-.nav { margin-left: auto; display: flex; gap: 18px; }
-.nav a { color: var(--muted); text-decoration: none; font-size: .92rem; }
-.nav a:hover { color: var(--text); }
+.nav { display: flex; gap: 4px; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 4px; }
+.nav a { color: var(--muted); text-decoration: none; font-size: .9rem; padding: 6px 12px; border-radius: 7px; white-space: nowrap; }
+.nav a:hover { color: var(--text); background: var(--card); }
+.nav a.active { background: var(--accent); color: #fff; font-weight: 600; }
 .tabs { display: flex; gap: 4px; margin-bottom: 10px; }
 .tab { background: transparent; border: 1px solid var(--line); color: var(--muted); padding: 7px 14px; border-radius: 8px; cursor: pointer; }
 .tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
@@ -105,11 +108,14 @@ a.btn { text-decoration: none; display: inline-block; }
 .vt { margin-left: 8px; font-family: system-ui, sans-serif; font-size: .8rem; color: #a5b4fc; white-space: nowrap; }
 
 /* --- Week 4 --- */
-.nav { align-items: center; }
-.who { color: var(--text); font-size: .88rem; padding-left: 10px; border-left: 1px solid var(--line); }
+.account { display: flex; align-items: center; gap: 14px; margin-left: auto; }
+.who { display: flex; align-items: center; gap: 8px; font-size: .88rem; line-height: 1.25; }
+.who small { display: block; color: var(--muted); font-size: .72rem; }
+.avatar { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--line); font-weight: 700; }
 .inline { display: inline; margin: 0; }
-.linklike { background: none; border: 0; color: var(--muted); cursor: pointer; font-size: .92rem; padding: 0; }
-.linklike:hover { color: var(--text); }
+.btn.logout { background: #dc2626; padding: 9px 16px; white-space: nowrap; }
+.btn:focus-visible, .nav a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 760px) { .nav { order: 3; width: 100%; } .nav a { flex: 1; text-align: center; } .who-name { display: none; } }
 .narrow { max-width: 460px; margin: 40px auto; }
 .narrow-left { max-width: 520px; }
 .stack { display: flex; flex-direction: column; gap: 12px; }
@@ -119,7 +125,8 @@ a.btn { text-decoration: none; display: inline-block; }
 .btn.small { padding: 4px 10px; font-size: .8rem; }
 
 /* --- Case charts --- */
-.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 18px; }
+.card:has(.table) { overflow-x: auto; }
 .tile { padding: 14px 18px; }
 .tile-label { color: var(--muted); font-size: .85rem; }
 .tile-num { font-size: 2rem; font-weight: 700; }

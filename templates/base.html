@@ -9,20 +9,30 @@
 </head>
 <body>
   <header class="topbar">
-    <a href="{{ url_for('index') }}" class="brand">✉️ Email Header Analyser</a>
-    <span class="tag">Email forensics tool</span>
-    {% if g.user %}
-    <nav class="nav">
-      <a href="{{ url_for('index') }}">New analysis</a>
-      <a href="{{ url_for('cases_list') }}">Cases</a>
-      {% if g.user.is_admin %}<a href="{{ url_for('users_admin') }}">Users</a>{% endif %}
-      <span class="who">👤 {{ g.user.full_name }}</span>
-      <form method="post" action="{{ url_for('logout') }}" class="inline">
-        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
-        <button class="linklike">Log out</button>
-      </form>
-    </nav>
-    {% endif %}
+    <div class="topbar-inner">
+      <a href="{{ url_for('index') }}" class="brand">
+        <span class="brand-icon">✉️</span>
+        <span>Email Header Analyser<small>Email forensics tool</small></span>
+      </a>
+      {% if g.user %}
+      <nav class="nav" aria-label="Main">
+        {% set here = request.endpoint %}
+        <a href="{{ url_for('index') }}"{% if here == 'index' %} class="active" aria-current="page"{% endif %}>New analysis</a>
+        <a href="{{ url_for('cases_list') }}"{% if here in ('cases_list', 'case_view') %} class="active" aria-current="page"{% endif %}>Cases</a>
+        {% if g.user.is_admin %}<a href="{{ url_for('users_admin') }}"{% if here == 'users_admin' %} class="active" aria-current="page"{% endif %}>Users</a>{% endif %}
+      </nav>
+      <div class="account">
+        <span class="who">
+          <span class="avatar" aria-hidden="true">{{ (g.user.full_name or g.user.username)[:1]|upper }}</span>
+          <span class="who-name">{{ g.user.full_name }}<small>{{ "Admin" if g.user.is_admin else "Investigator" }}</small></span>
+        </span>
+        <form method="post" action="{{ url_for('logout') }}" class="inline">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <button class="btn logout">⏻ Log out</button>
+        </form>
+      </div>
+      {% endif %}
+    </div>
   </header>
   <main class="container">
     {% for m in get_flashed_messages() %}<div class="flash">{{ m }}</div>{% endfor %}
