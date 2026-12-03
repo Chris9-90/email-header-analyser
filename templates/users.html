@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Users · Email Header Analyser{% endblock %}
+{% block content %}
+<section class="card">
+  <h1>Investigator accounts</h1>
+  <table class="table">
+    <thead><tr><th>Username</th><th>Full name</th><th>Role</th><th>Created</th><th></th></tr></thead>
+    <tbody>
+    {% for u in users %}
+      <tr class="noclick">
+        <td class="mono">{{ u.username }}</td><td>{{ u.full_name }}</td>
+        <td>{% if u.is_admin %}<span class="badge medium">admin</span>{% else %}<span class="badge low">investigator</span>{% endif %}</td>
+        <td class="muted small">{{ u.created_at }}</td>
+        <td>{% if u.id != g.user.id %}
+          <form method="post" action="{{ url_for('user_delete', user_id=u.id) }}" onsubmit="return confirm('Delete {{ u.username }}?')">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn ghost small">Delete</button>
+          </form>{% else %}<span class="muted small">you</span>{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+<section class="card narrow-left">
+  <h2>Add an investigator</h2>
+  {% if error %}<div class="alert">{{ error }}</div>{% endif %}
+  <form method="post" class="stack">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label>Full name <input class="input" name="full_name" required></label>
+    <label>Username <input class="input" name="username" required></label>
+    <label>Temporary password (min. 8) <input class="input" type="password" name="password" minlength="8" autocomplete="new-password" required></label>
+    <label class="check"><input type="checkbox" name="is_admin"> Admin (can manage users and delete cases)</label>
+    <button class="btn">Create account</button>
+  </form>
+</section>
+{% endblock %}

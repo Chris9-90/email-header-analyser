@@ -1,0 +1,24 @@
+Delivered-To: victim@gmail.com
+Received: by 2002:a05:7300:1a2b:b0:12a:abcd:ef01 with SMTP id f43csp998877dyb;
+        Wed, 2 Dec 2026 03:22:41 -0800 (PST)
+Return-Path: <bounce-7781@mailer-promo-xyz.ru>
+Received: from mail.mailer-promo-xyz.ru (mail.mailer-promo-xyz.ru. [185.220.101.47])
+        by mx.google.com with ESMTP id m12si4455667wrx.301.2026.12.02.03.22.40
+        for <victim@gmail.com>;
+        Wed, 02 Dec 2026 03:22:40 -0800 (PST)
+Received-SPF: fail (google.com: domain of bounce-7781@mailer-promo-xyz.ru does not designate 185.220.101.47 as permitted sender) client-ip=185.220.101.47;
+Authentication-Results: mx.google.com;
+       spf=fail (google.com: domain of bounce-7781@mailer-promo-xyz.ru does not designate 185.220.101.47 as permitted sender) smtp.mailfrom=bounce-7781@mailer-promo-xyz.ru;
+       dmarc=fail (p=REJECT sp=REJECT dis=QUARANTINE) header.from=zanaco.co.zm
+Received: from [192.168.1.15] (unknown [41.216.186.77])
+        by mail.mailer-promo-xyz.ru (Postfix) with ESMTPSA id 1A2B3C4D5E
+        for <victim@gmail.com>; Wed,  2 Dec 2026 11:22:38 +0000 (UTC)
+X-Originating-IP: [41.216.186.77]
+Date: Wed, 02 Dec 2026 11:22:38 +0000
+From: "security@zanaco.co.zm" <alerts@zanaco-secure-login.com>
+Reply-To: zanaco.verify.team@protonmail.com
+To: victim@gmail.com
+Message-ID: <20261202112238.77AB@mailer-promo-xyz.ru>
+Subject: URGENT: Your account has been suspended - verify within 24 hours
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8

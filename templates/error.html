@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Error {{ code }}{% endblock %}
+{% block content %}
+<section class="card narrow">
+  <h1>{{ {400: "Bad request", 403: "Not allowed", 404: "Not found"}.get(code, "Error") }}</h1>
+  <p class="muted">{{ message }}</p>
+  <a class="btn" href="{{ url_for('index') }}">Back to start</a>
+</section>
+{% endblock %}

@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h1>Analyse an email</h1>
+  <p class="muted">Paste the raw headers, or upload the email as an <b>.eml</b> file.
+     Gmail: open the email → ⋮ → <b>Show original</b> (or <b>Download message</b> for .eml).
+     Outlook: File → Properties → <b>Internet headers</b>.</p>
+
+  {% if error %}<div class="alert">{{ error }}</div>{% endif %}
+
+  <form method="post" action="{{ url_for('analyse_view') }}" enctype="multipart/form-data">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <div class="tabs">
+      <button type="button" class="tab active" data-tab="paste">Paste headers</button>
+      <button type="button" class="tab" data-tab="upload">Upload .eml file</button>
+    </div>
+
+    <div class="tab-panel" id="tab-paste">
+      <textarea id="headers" name="headers" rows="14" placeholder="Received: from ...&#10;Authentication-Results: ...&#10;From: ...&#10;Subject: ..."></textarea>
+      {% if samples %}
+      <div class="samples">
+        <span class="muted">Try a sample:</span>
+        {% for name in samples %}<button type="button" class="btn ghost" data-sample="{{ name }}">{{ name|capitalize }}</button>{% endfor %}
+      </div>
+      {% endif %}
+    </div>
+
+    <div class="tab-panel hidden" id="tab-upload">
+      <label class="drop" id="drop">
+        <input type="file" name="eml_file" id="eml_file" accept=".eml,.txt,message/rfc822">
+        <span id="drop-text">📎 Click to choose an .eml file, or drag it here</span>
+      </label>
+      <p class="muted small">The original file is stored unchanged and its SHA-256 hash is recorded as evidence.</p>
+    </div>
+
+    <div class="options">
+      <span class="muted small">Investigator: <b>{{ g.user.full_name }}</b></span>
+      <label class="check"><input type="checkbox" name="ip_lookup" checked> IP owner &amp; location</label>
+      <label class="check"><input type="checkbox" name="dns_check" checked> Live DNS check of sender domain</label>
+      <button type="submit" class="btn">Analyse &amp; open case</button>
+    </div>
+  </form>
+</section>
+
+<script>
+  const samples = {{ samples|tojson }};
+  document.querySelectorAll('[data-sample]').forEach(b =>
+    b.addEventListener('click', () => { document.getElementById('headers').value = samples[b.dataset.sample]; }));
+
+  const fileInput = document.getElementById('eml_file');
+  document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x === t));
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('hidden', p.id !== 'tab-' + t.dataset.tab));
+    // Only send the active input
+    if (t.dataset.tab === 'paste') { fileInput.value = ''; document.getElementById('drop-text').textContent = '📎 Click to choose an .eml file, or drag it here'; }
+    else document.getElementById('headers').value = '';
+  }));
+  fileInput.addEventListener('change', () => {
+    if (fileInput.files[0]) document.getElementById('drop-text').textContent = '✅ ' + fileInput.files[0].name;
+  });
+  const drop = document.getElementById('drop');
+  ['dragover','dragenter'].forEach(e => drop.addEventListener(e, ev => { ev.preventDefault(); drop.classList.add('over'); }));
+  ['dragleave','drop'].forEach(e => drop.addEventListener(e, () => drop.classList.remove('over')));
+  drop.addEventListener('drop', ev => { ev.preventDefault(); fileInput.files = ev.dataTransfer.files; fileInput.dispatchEvent(new Event('change')); });
+</script>
+{% endblock %}

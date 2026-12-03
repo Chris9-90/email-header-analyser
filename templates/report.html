@@ -1,0 +1,251 @@
+{% extends "base.html" %}
+{% set p = r.parsed %}{% set a = r.auth %}{% set risk = r.risk %}
+{% block title %}Report · {{ p.subject or "Email" }}{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+{% endblock %}
+{% block content %}
+
+<a href="{{ url_for('cases_list') }}" class="back">← All cases</a>
+
+<!-- Case bar -->
+<section class="card casebar">
+  <div>
+    <div class="case-ref">{{ case.case_ref }}</div>
+    <div class="muted small">Created {{ case.created_at }}{% if case.investigator %} · Investigator: <b>{{ case.investigator }}</b>{% endif %} · Source: {{ case.source }} ({{ case.evidence_size }} bytes)</div>
+    <div class="small">SHA-256 <span class="mono">{{ case.sha256 }}</span>
+      {% if case.integrity_ok %}<span class="result pass">integrity ok</span>{% else %}<span class="result fail">integrity failed</span>{% endif %}</div>
+  </div>
+  <div class="actions">
+    <a class="btn" href="{{ url_for('case_pdf', case_id=case.id) }}">⬇ PDF report</a>
+    <a class="btn ghost" href="{{ url_for('case_evidence', case_id=case.id) }}">Original evidence</a>
+  </div>
+</section>
+
+<!-- Verdict -->
+<section class="card verdict {{ risk.level }}">
+  <div class="score">
+    <span class="score-num">{{ risk.score }}</span><span class="score-max">/100</span>
+  </div>
+  <div>
+    <h1>{{ risk.verdict }}</h1>
+    <p class="muted">Subject: <b>{{ p.subject or "(none)" }}</b></p>
+    <p class="muted">Origin IP: <b>{{ p.origin_ip or "not found" }}</b>
+      {% if p.origin_ip and r.ip_info.get(p.origin_ip) and not r.ip_info[p.origin_ip].private %}
+        · {{ r.ip_info[p.origin_ip].city }}, {{ r.ip_info[p.origin_ip].country }} · {{ r.ip_info[p.origin_ip].isp }}
+      {% endif %}
+    </p>
+  </div>
+</section>
+
+<!-- Findings -->
+<section class="card">
+  <h2>Findings</h2>
+  {% if risk.findings %}
+    <ul class="findings">
+    {% for f in risk.findings %}
+      <li class="{{ f.severity }}">
+        <span class="badge {{ f.severity }}">{{ f.severity }}</span>
+        <div><b>{{ f.title }}</b> <span class="pts">+{{ f.points }}</span><br><span class="muted">{{ f.detail }}</span></div>
+      </li>
+    {% endfor %}
+    </ul>
+  {% else %}
+    <p>No red flags found.</p>
+  {% endif %}
+</section>
+
+<div class="grid">
+  <!-- Authentication -->
+  <section class="card">
+    <h2>Authentication</h2>
+    <table class="kv">
+      {% for name, key in [("SPF","spf"),("DKIM","dkim"),("DMARC","dmarc")] %}
+      <tr><th>{{ name }}</th><td><span class="result {{ a[key] or 'missing' }}">{{ a[key] or "not recorded" }}</span></td></tr>
+      {% endfor %}
+      <tr><th>DKIM domain</th><td>{{ a.dkim_domain or "—" }}</td></tr>
+      <tr><th>SPF domain</th><td>{{ a.spf_domain or "—" }}</td></tr>
+    </table>
+    {% for n in a.notes %}<p class="note">ℹ️ {{ n }}</p>{% endfor %}
+  </section>
+
+  <!-- Key fields -->
+  <section class="card">
+    <h2>Sender details</h2>
+    <table class="kv">
+      <tr><th>From</th><td>{% if p.from_display %}"{{ p.from_display }}" {% endif %}&lt;{{ p.from_address or "?" }}&gt;</td></tr>
+      <tr><th>Reply-To</th><td>{{ p.reply_to or "—" }}</td></tr>
+      <tr><th>Return-Path</th><td>{{ p.return_path or "—" }}</td></tr>
+      <tr><th>To</th><td>{{ p.to or "—" }}</td></tr>
+      <tr><th>Date</th><td>{{ p.date or "—" }}</td></tr>
+      <tr><th>Message-ID</th><td class="mono">{{ p.message_id or "—" }}</td></tr>
+      <tr><th>X-Originating-IP</th><td class="mono">{{ p.x_originating_ip or "—" }}</td></tr>
+    </table>
+  </section>
+</div>
+
+{% if r.dns %}{% set d = r.dns %}
+<section class="card">
+  <h2>Sender domain DNS <span class="muted small">(live check of {{ d.domain or "?" }})</span></h2>
+  {% if d.error %}<p class="note">⚠️ {{ d.error }}</p>
+  {% else %}
+  <table class="kv">
+    <tr><th>Domain exists</th><td>{% if d.exists %}<span class="result pass">yes</span>{% else %}<span class="result fail">no (NXDOMAIN)</span>{% endif %}</td></tr>
+    {% if d.exists %}
+    <tr><th>MX (mail servers)</th><td class="mono">{% for pr, host in d.mx %}{{ host }} ({{ pr }}){% if not loop.last %}<br>{% endif %}{% else %}<span class="result softfail">none</span>{% endfor %}</td></tr>
+    <tr><th>SPF record</th><td class="mono">{{ d.spf or "none published" }}</td></tr>
+    <tr><th>DMARC record</th><td class="mono">{{ d.dmarc or "none published" }}{% if d.dmarc_policy %} <span class="chip">policy: {{ d.dmarc_policy }}</span>{% endif %}</td></tr>
+    {% endif %}
+  </table>
+  {% endif %}
+</section>
+{% endif %}
+
+{% if r.content %}{% set c = r.content %}
+<!-- Body -->
+<section class="card">
+  <h2>Email body</h2>
+  <p class="muted small">{{ "Plain text" if c.has_text }}{{ " + " if c.has_text and c.has_html }}{{ "HTML" if c.has_html }}{% if not c.has_text and not c.has_html %}No readable text{% endif %}
+     · {{ c.links|length }} link(s) · {{ c.attachments|length }} attachment(s)</p>
+  {% if c.preview %}<blockquote class="preview">{{ c.preview }}{% if c.preview|length >= 600 %}…{% endif %}</blockquote>{% endif %}
+  {% if c.pressure_phrases %}
+    <p class="small"><b>Pressure words found:</b>
+    {% for p in c.pressure_phrases %}<span class="chip {{ 'warn' if c.pressure_phrases|length >= 3 }}">{{ p }}</span> {% endfor %}</p>
+  {% endif %}
+  {% for e in c.errors %}<p class="note">⚠️ {{ e }}</p>{% endfor %}
+</section>
+
+<!-- Links -->
+{% if c.links %}
+<section class="card">
+  <h2>Links <span class="muted small">({{ c.links|length }} found; the real destination is what counts, not the text shown)</span></h2>
+  <table class="table links">
+    <thead><tr><th>Text shown to reader</th><th>Real destination</th><th>Warnings</th></tr></thead>
+    <tbody>
+    {% for l in c.links %}
+      {% set worst = 'high' if l.flags|selectattr('severity','eq','high')|list else ('medium' if l.flags|selectattr('severity','eq','medium')|list else ('low' if l.flags else 'ok')) %}
+      <tr class="noclick">
+        <td>{{ l.text or "(plain-text link)" }}</td>
+        <td class="mono small"><span class="dot {{ worst }}"></span>{{ l.url|truncate(80) }}</td>
+        <td class="small">{% for f in l.flags %}<div class="flag {{ f.severity }}">{{ f.message }}</div>{% else %}<span class="muted">none</span>{% endfor %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p class="note">🔒 Links are shown as text only and are never opened by this tool. Don't click them.</p>
+</section>
+{% endif %}
+
+<!-- Attachments -->
+{% if c.attachments %}
+<section class="card">
+  <h2>Attachments <span class="muted small">({{ c.attachments|length }}; inspected without opening)</span></h2>
+  {% for att in c.attachments %}
+  <div class="attachment {{ 'danger' if att.flags|selectattr('severity','eq','high')|list }}">
+    <div class="att-head"><span class="att-icon">{{ '⚠️' if att.flags else '📄' }}</span> <b>{{ att.filename }}</b>
+      <span class="chip">{{ att.size }} bytes</span></div>
+    <table class="kv small">
+      <tr><th>Claimed type</th><td class="mono">{{ att.declared_type }}</td></tr>
+      <tr><th>Real type (magic bytes)</th><td>{{ att.real_type }}</td></tr>
+      <tr><th>SHA-256</th><td class="mono">{{ att.sha256 }}
+        <a class="vt" href="https://www.virustotal.com/gui/file/{{ att.sha256 }}" target="_blank" rel="noopener noreferrer">Check on VirusTotal ↗</a></td></tr>
+      <tr><th>MD5</th><td class="mono">{{ att.md5 }}</td></tr>
+      {% if att.contents %}<tr><th>Archive contents</th><td class="mono">{{ att.contents|join(", ") }}</td></tr>{% endif %}
+    </table>
+    {% for f in att.flags %}<div class="flag {{ f.severity }}">{{ f.message }}</div>{% endfor %}
+  </div>
+  {% endfor %}
+  <p class="note">The VirusTotal button looks up the file's hash only. The file itself is never uploaded.</p>
+</section>
+{% endif %}
+{% endif %}
+
+<!-- Route -->
+<section class="card">
+  <h2>Route the email took <span class="muted small">({{ p.hops|length }} hops, first hop at the top)</span></h2>
+  {% if r.ip_error %}<p class="note">⚠️ {{ r.ip_error }}</p>{% endif %}
+  {% if p.hops %}
+  <ol class="timeline">
+    {% for h in p.hops %}
+    {% set info = r.ip_info.get(h.from_ip) if h.from_ip else None %}
+    <li>
+      <div class="hop-head">
+        <span class="hop-no">Hop {{ h.number }}</span>
+        <span class="mono">{{ h.from_host or "?" }}</span> → <span class="mono">{{ h.by_host or "?" }}</span>
+        {% if h.protocol %}<span class="chip">{{ h.protocol }}</span>{% endif %}
+        {% if h.delay_seconds is not none %}
+          <span class="chip {% if h.delay_seconds < 0 %}warn{% endif %}">
+            {% if h.delay_seconds < 0 %}{{ h.delay_seconds|int }}s (backwards){% else %}+{{ h.delay_seconds|int }}s{% endif %}
+          </span>
+        {% endif %}
+      </div>
+      <div class="hop-body muted">
+        {% if h.from_ip %}IP <span class="mono">{{ h.from_ip }}</span>
+          {% if info and info.private %} · private address
+          {% elif info %} · {{ info.city }}, {{ info.country }} · {{ info.isp }}{% if info.asn %} · {{ info.asn }}{% endif %}{% if info.proxy %} · <b class="red">PROXY</b>{% endif %}
+          {% endif %}
+        {% else %}No IP recorded{% endif %}
+        {% if h.timestamp %} · {{ h.timestamp.strftime("%d %b %Y %H:%M:%S %z") }}{% endif %}
+      </div>
+      <details><summary>Raw header</summary><pre>{{ h.raw }}</pre></details>
+    </li>
+    {% endfor %}
+  </ol>
+  {% else %}<p>No Received headers found.</p>{% endif %}
+
+  {% set points = [] %}
+  {% for ip, info in r.ip_info.items() if not info.private and info.lat is not none %}
+    {% set _ = points.append({"ip": ip, "lat": info.lat, "lon": info.lon, "label": (info.city or "") ~ ", " ~ (info.country or "")}) %}
+  {% endfor %}
+  {% if points %}
+  <div id="map"></div>
+  <script>
+    const pts = {{ points|tojson }};
+    if (typeof L === 'undefined') { document.getElementById('map').remove(); }  // map library offline
+    else {
+    const map = L.map('map');
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution: '© OpenStreetMap'}).addTo(map);
+    const latlngs = pts.map(p => { L.marker([p.lat, p.lon]).addTo(map).bindPopup(`<b>${p.ip}</b><br>${p.label}`); return [p.lat, p.lon]; });
+    if (latlngs.length > 1) { L.polyline(latlngs, {color: '#6366f1'}).addTo(map); map.fitBounds(latlngs, {padding: [30, 30]}); }
+    else map.setView(latlngs[0], 5);
+    }
+  </script>
+  {% endif %}
+</section>
+
+<div class="grid">
+  <section class="card" id="notes">
+    <h2>Investigator notes</h2>
+    <form method="post" action="{{ url_for('case_notes', case_id=case.id) }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <textarea name="notes" rows="6" placeholder="Observations, next steps, people contacted...">{{ case.notes }}</textarea>
+      <div class="options">
+        <span class="muted small">Saved as {{ g.user.full_name }}</span>
+        <button class="btn">Save notes</button>
+      </div>
+    </form>
+  </section>
+  <section class="card">
+    <h2>Audit log <span class="muted small">(chain of custody)</span></h2>
+    <ul class="audit">
+      {% for e in case.audit %}<li><span class="muted small">{{ e.at }} · {{ e.by_whom }}</span><br>{{ e.action }}</li>{% endfor %}
+    </ul>
+  </section>
+</div>
+
+<section class="card">
+  <details><summary><b>All headers ({{ p.header_count }})</b></summary>
+    <table class="kv mono small">
+      {% for k, v in p.all_headers %}<tr><th>{{ k }}</th><td>{{ v }}</td></tr>{% endfor %}
+    </table>
+  </details>
+</section>
+{% if g.user.is_admin %}
+<form method="post" action="{{ url_for('case_delete', case_id=case.id) }}" class="delete-form"
+      onsubmit="return confirm('Delete case {{ case.case_ref }}? This cannot be undone.')">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <button class="btn danger">Delete case</button>
+</form>
+{% endif %}
+{% endblock %}

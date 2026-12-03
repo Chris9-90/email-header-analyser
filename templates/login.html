@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Log in · Email Header Analyser{% endblock %}
+{% block content %}
+<section class="card narrow">
+  <h1>Investigator login</h1>
+  <p class="muted">Case files contain private emails, so access is restricted to registered investigators.</p>
+  {% if error %}<div class="alert">{{ error }}</div>{% endif %}
+  <form method="post" class="stack">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label>Username <input class="input" name="username" autocomplete="username" required autofocus></label>
+    <label>Password <input class="input" type="password" name="password" autocomplete="current-password" required></label>
+    <button class="btn">Log in</button>
+  </form>
+</section>
+{% endblock %}

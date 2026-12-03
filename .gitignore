@@ -1,0 +1,12 @@
+cases.db
+__pycache__/
+.pytest_cache/
+venv/
+results/
+.env
+
+# Real emails collected for evaluation stay on this computer; only the samples are shared
+dataset/phishing/*
+dataset/legitimate/*
+!dataset/phishing/sample-*
+!dataset/legitimate/sample-*

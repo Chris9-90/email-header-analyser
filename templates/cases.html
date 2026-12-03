@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Cases · Email Header Analyser{% endblock %}
+{% block content %}
+<section class="card">
+  <div class="row-between">
+    <h1>Case history</h1>
+    <form method="get" class="search">
+      <input type="text" name="q" value="{{ q }}" placeholder="Search ref, subject, sender, IP" class="input">
+      <button class="btn ghost">Search</button>
+    </form>
+  </div>
+  {% if cases %}
+  <table class="table">
+    <thead><tr><th>Case</th><th>Created</th><th>Subject</th><th>From</th><th>Origin IP</th><th>Risk</th></tr></thead>
+    <tbody>
+    {% for c in cases %}
+      <tr onclick="location.href='{{ url_for('case_view', case_id=c.id) }}'">
+        <td><a href="{{ url_for('case_view', case_id=c.id) }}">{{ c.case_ref }}</a></td>
+        <td class="muted small">{{ c.created_at }}</td>
+        <td>{{ (c.subject or "(no subject)")|truncate(50) }}</td>
+        <td class="mono small">{{ c.from_address or "—" }}</td>
+        <td class="mono small">{{ c.origin_ip or "—" }}</td>
+        <td><span class="badge {{ c.level }}">{{ c.score }}</span></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+    <p class="muted">{% if q %}No cases match "{{ q }}".{% else %}No cases yet. <a href="{{ url_for('index') }}">Analyse an email</a> to create one.{% endif %}</p>
+  {% endif %}
+</section>
+{% endblock %}

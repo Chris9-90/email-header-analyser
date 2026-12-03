@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Email Header Analyser{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <header class="topbar">
+    <a href="{{ url_for('index') }}" class="brand">✉️ Email Header Analyser</a>
+    <span class="tag">Email forensics tool</span>
+    {% if g.user %}
+    <nav class="nav">
+      <a href="{{ url_for('index') }}">New analysis</a>
+      <a href="{{ url_for('cases_list') }}">Cases</a>
+      {% if g.user.is_admin %}<a href="{{ url_for('users_admin') }}">Users</a>{% endif %}
+      <span class="who">👤 {{ g.user.full_name }}</span>
+      <form method="post" action="{{ url_for('logout') }}" class="inline">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="linklike">Log out</button>
+      </form>
+    </nav>
+    {% endif %}
+  </header>
+  <main class="container">
+    {% for m in get_flashed_messages() %}<div class="flash">{{ m }}</div>{% endfor %}
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="footer">Built for digital forensics coursework · Analyse only emails you're authorised to investigate</footer>
+</body>
+</html>

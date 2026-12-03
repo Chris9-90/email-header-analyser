@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}First-time setup · Email Header Analyser{% endblock %}
+{% block content %}
+<section class="card narrow">
+  <h1>Welcome. Create the admin account</h1>
+  <p class="muted">No accounts exist yet. This first account becomes the administrator, who can add other investigators.</p>
+  {% if error %}<div class="alert">{{ error }}</div>{% endif %}
+  <form method="post" class="stack">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label>Full name <input class="input" name="full_name" required autofocus></label>
+    <label>Username <input class="input" name="username" autocomplete="username" required></label>
+    <label>Password (min. 8 characters) <input class="input" type="password" name="password" minlength="8" autocomplete="new-password" required></label>
+    <label>Confirm password <input class="input" type="password" name="confirm" minlength="8" autocomplete="new-password" required></label>
+    <button class="btn">Create account</button>
+  </form>
+</section>
+{% endblock %}

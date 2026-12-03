@@ -1,0 +1,98 @@
+Delivered-To: victim@gmail.com
+Received: by 2002:a05:7300:1a2b:b0:12a:abcd:ef01 with SMTP id f43csp998877dyb;
+        Wed, 2 Dec 2026 03:22:41 -0800 (PST)
+Return-Path: <bounce-7781@mailer-promo-xyz.ru>
+Received: from mail.mailer-promo-xyz.ru (mail.mailer-promo-xyz.ru. [185.220.101.47])
+        by mx.google.com with ESMTP id m12si4455667wrx.301.2026.12.02.03.22.40
+        for <victim@gmail.com>;
+        Wed, 02 Dec 2026 03:22:40 -0800 (PST)
+Received-SPF: fail (google.com: domain of bounce-7781@mailer-promo-xyz.ru does not designate 185.220.101.47 as permitted sender) client-ip=185.220.101.47;
+Authentication-Results: mx.google.com;
+       spf=fail (google.com: domain of bounce-7781@mailer-promo-xyz.ru does not designate 185.220.101.47 as permitted sender) smtp.mailfrom=bounce-7781@mailer-promo-xyz.ru;
+       dmarc=fail (p=REJECT sp=REJECT dis=QUARANTINE) header.from=zanaco.co.zm
+Received: from [192.168.1.15] (unknown [41.216.186.77])
+        by mail.mailer-promo-xyz.ru (Postfix) with ESMTPSA id 1A2B3C4D5E
+        for <victim@gmail.com>; Wed,  2 Dec 2026 11:22:38 +0000 (UTC)
+X-Originating-IP: [41.216.186.77]
+Date: Wed, 02 Dec 2026 11:22:38 +0000
+From: "security@zanaco.co.zm" <alerts@zanaco-secure-login.com>
+Reply-To: zanaco.verify.team@protonmail.com
+To: victim@gmail.com
+Message-ID: <20261202112238.77AB@mailer-promo-xyz.ru>
+Subject: URGENT: Your account has been suspended - verify within 24 hours
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6270442678661702504=="
+
+--===============6270442678661702504==
+Content-Type: multipart/alternative;
+ boundary="===============1575734127467245797=="
+
+--===============1575734127467245797==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Valued Customer,
+
+We detected unusual activity on your ZANACO account. Your account has been su=
+spended.
+To restore access you must verify your details immediately: http://zanac0.co.=
+zm/verify
+Failure to confirm your PIN within 24 hours will result in permanent closure.
+
+ZANACO Security Team
+
+--===============1575734127467245797==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial">
+<p>Dear Valued Customer,</p>
+<p>We detected <b>unusual activity</b> on your ZANACO account. Your account h=
+as been <b>suspended</b>.</p>
+<p>To restore access you must verify your details <b>immediately</b>:</p>
+<p><a href=3D"http://zanaco.co.zm.account-verify.xyz/login?id=3D8812">https:/=
+/www.zanaco.co.zm/secure-login</a></p>
+<p>Or use our mobile link: <a href=3D"https://bit.ly/3zNco9x">Verify on mobil=
+e</a></p>
+<p>Failure to confirm your PIN within 24 hours will result in permanent closu=
+re.</p>
+<p>Help: <a href=3D"http://41.216.186.77/support">Contact support</a></p>
+<p><a href=3D"https://www.zanaco.co.zm/privacy">Privacy policy</a></p>
+<p>ZANACO Security Team</p>
+</body></html>
+
+--===============1575734127467245797==--
+
+--===============6270442678661702504==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="ZANACO_Statement_Dec2026.pdf.exe"
+MIME-Version: 1.0
+
+TVoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+
+--===============6270442678661702504==
+Content-Type: application/vnd.ms-word.document.macroEnabled.12
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Account_Verification_Form.docm"
+MIME-Version: 1.0
+
+UEsDBBQAAAAAAE2Bg13HHBc8CAAAAAgAAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbDxUeXBlcy8+
+UEsDBBQAAAAAAE2Bg13dWoYNDQAAAA0AAAARAAAAd29yZC9kb2N1bWVudC54bWw8dzpkb2N1bWVu
+dC8+UEsDBBQAAAAAAE2Bg12nnKEWIQAAACEAAAATAAAAd29yZC92YmFQcm9qZWN0LmJpbnBsYWNl
+aG9sZGVyIC0gbm90IHJlYWwgbWFjcm8gY29kZVBLAQIUAxQAAAAAAE2Bg13HHBc8CAAAAAgAAAAT
+AAAAAAAAAAAAAACAAQAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAhQDFAAAAAAATYGDXd1ahg0N
+AAAADQAAABEAAAAAAAAAAAAAAIABOQAAAHdvcmQvZG9jdW1lbnQueG1sUEsBAhQDFAAAAAAATYGD
+XaecoRYhAAAAIQAAABMAAAAAAAAAAAAAAIABdQAAAHdvcmQvdmJhUHJvamVjdC5iaW5QSwUGAAAA
+AAMAAwDBAAAAxwAAAAAA
+
+--===============6270442678661702504==--

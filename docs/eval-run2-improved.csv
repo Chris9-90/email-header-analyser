@@ -1,0 +1,1001 @@
+file,label,score,verdict,findings,subject
+phishing/sample-1.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,CLIENTE PRIME - BRADESCO LIVELO: Seu cartão tem 92.990 pontos LIVELO expirando hoje!
+phishing/sample-10003.eml,phishing,25,Suspicious - review carefully,Return-Path differs from From; Pressure / urgency language,⚠️ Final Notice: Device Update Needed Immediately
+phishing/sample-1001.eml,phishing,65,Likely spoofed / phishing,Deceptive links in the body; Reply-To differs from From; No DKIM signature,Comunicado: Proposta de negociação liberada para phishing@pot
+phishing/sample-10020.eml,phishing,15,Low risk,,Subscription Payment Notice: BL8GAR - Invoice #36892
+phishing/sample-10025.eml,phishing,5,Low risk,,Votre prochaine compétence est déjà réglée par votre CPF
+phishing/sample-10031.eml,phishing,0,Low risk,,Bountied air purifier had a dirty data secret
+phishing/sample-1004.eml,phishing,65,Likely spoofed / phishing,Deceptive links in the body; Reply-To differs from From; No DKIM signature,Condições para renegociação de débitos disponíveis - ID: 218337801
+phishing/sample-10041.eml,phishing,0,Low risk,,Unlock 350% up to C$2000 + 1000 FS and supercharge your play from the very first spin!
+phishing/sample-10047.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Bradesco informa: Seu cartão American Express está pronto - ID: 720346642
+phishing/sample-10049.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From,Seniors Over 60 Are Clearing Out Mucus in Just 7 Seconds (No Inhalers)
+phishing/sample-10052.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Sent from a free Microsoft 365 trial domain,#rodrigofp: Claim 500 BNB Now
+phishing/sample-10054.eml,phishing,5,Low risk,,🎁 250 Freispiele auf MegawaysVip (Heute sichern)
+phishing/sample-10060.eml,phishing,10,Low risk,Pressure / urgency language,Exclusive Offer Inside: 100 Free Spins for New Players at Wildsino bonus!
+phishing/sample-10072.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,Wat zou jij doen als ik voor je stond? 😉
+phishing/sample-10074.eml,phishing,10,Low risk,Pressure / urgency language,The Allocation Begins
+phishing/sample-10087.eml,phishing,30,Suspicious - review carefully,Reply-To differs from From,Surprising connection between neuropathy and your morning routine
+phishing/sample-10089.eml,phishing,60,Likely spoofed / phishing,DMARC failed; Suspicious links in the body; Pressure / urgency language,We've blocked your account! 🚫Your photos and videos will be deleted on 08/04/2026 ⚠️Renew your subscription for free now!
+phishing/sample-10104.eml,phishing,15,Low risk,No DKIM signature,Pedágio não pago: sua placa foi identificada no sistema - ID: 264932194
+phishing/sample-10111.eml,phishing,5,Low risk,,250 Tours Offerts + 5 000 € à Gagner 💰 (100% Gratuit)
+phishing/sample-10115.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Bradesco notifica aprovação para cartão American Express Black. ID: 105656329 | Seu perfil foi aprovado para o cartão mais exclusivo. ID: 105656329
+phishing/sample-10117.eml,phishing,10,Low risk,,Get 1000+ channels & apps with Flixy
+phishing/sample-10122.eml,phishing,20,Suspicious - review carefully,No DKIM signature,L'opportunité de 2026 est enfin là 🚀
+phishing/sample-10124.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,ACCÉDER À MON FINANCEMENT ✅
+phishing/sample-10126.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Votre offre de rachat de crédits à taux compétitif ✅
+phishing/sample-10129.eml,phishing,45,Suspicious - review carefully,Brand name in display name; No DKIM signature; Missing From address,"Someone tried to Iog in To Your Account, User lD : phishing@pot"
+phishing/sample-1013.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Correios: Importação autorizada — pagamento de taxa alfandegária obrigatório para entrega. Código: 133871845
+phishing/sample-10142.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Ihre Sicherheit auf jeder Fahrt
+phishing/sample-10145.eml,phishing,5,Low risk,,Ihr privater ADAC100-Code läuft heute ab
+phishing/sample-10148.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"Message Content Casinova $3,000 bonus + 350 FS"
+phishing/sample-10151.eml,phishing,15,Low risk,No DKIM signature,🥰Groeten van prachtige Oekraïense meisjes🥰
+phishing/sample-10153.eml,phishing,20,Suspicious - review carefully,No DKIM signature,
+phishing/sample-10167.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Action Required: Confirm Your Payment Details
+phishing/sample-10179.eml,phishing,20,Suspicious - review carefully,No DKIM signature,RECEVOIR MON ANALYSE GRATUITE 🧐
+phishing/sample-10180.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Mutuelles Santé : comparez les offres 🚨
+phishing/sample-10185.eml,phishing,0,Low risk,,"The main thing is to have time to withdraw your +14,633$"
+phishing/sample-10188.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Action Required: Update Your Payment Information
+phishing/sample-1019.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Correios: Sua encomenda internacional foi tributada pela alfândega. Pague para liberar a entrega. Protocolo: 703515290
+phishing/sample-10191.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Blutdruck einfach zu Hause messen – ohne Aufwand
+phishing/sample-10193.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Your Winning Journey Starts at Roman Casino
+phishing/sample-10211.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,WELCOME BONUS 100% BONUS up to 750 +200 FREE SPINS
+phishing/sample-10216.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Réduisez vos mensualités dès aujourd'hui. ✅
+phishing/sample-10220.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,VÉRIFIER MON ALLOCATION MAINTENANT ✅
+phishing/sample-10223.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"phishing@pot, Play Now with 200 FREE SPINS Welcome Bonus!"
+phishing/sample-10225.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,200 FREE SPINS Welcome Bonus PENDING IN YOUR ACCOUNT
+phishing/sample-10229.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,YOUR UNCLAIMED FUND!!!
+phishing/sample-10236.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Your Wildsino Reward Has Been Confirmed
+phishing/sample-10238.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,"Copa 2026: R$ 100.000,00 MIL REAIS esperando por voce. Informe: VI856858989SA"
+phishing/sample-1024.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,DHL: Bevestig uw adres en betaal nu de verzendkosten.
+phishing/sample-10241.eml,phishing,0,Low risk,,Luma - Full Stack take-home
+phishing/sample-10243.eml,phishing,30,Suspicious - review carefully,Display name impersonation,Réduire vos mensualités de 430 €/mois — c'est possible
+phishing/sample-1025.eml,phishing,100,Likely spoofed / phishing,DMARC failed; Reply-To differs from From; SPF soft-fail; No DKIM signature; Return-Path differs from From; Suspicious links in the body,Media Markt Kunden Belohnungsprogramm ✅🎊
+phishing/sample-10254.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Votre adresse est éligible : -300€/an sur la fibre ? 🌐
+phishing/sample-10267.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,200 FREE SPINS Welcome Bonus PENDING IN YOUR ACCOUNT
+phishing/sample-10269.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,200 FREE SPINS Welcome Bonus PENDING IN YOUR ACCOUNT
+phishing/sample-1027.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"De Mousa, filho do Ministro da Defesa do Irã"
+phishing/sample-10276.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Ihr persönlicher Code FIRST200 – 65 % auf den WLAN-Verstärker
+phishing/sample-10299.eml,phishing,35,Suspicious - review carefully,No DKIM signature; Sent from a free Microsoft 365 trial domain; Suspicious links in the body,📢📢 Jetzt sichern: 250% Bonus bis zu 2.000€ + 400 Freispiele!
+phishing/sample-103.eml,phishing,0,Low risk,,Crédito IR Liberado - v5V0ZVRe1HjazliqQoYz
+phishing/sample-10300.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Offre limitée : profitez des avantages GPT aujourd’hui ⚡
+phishing/sample-10302.eml,phishing,60,Likely spoofed / phishing,SPF failed; Reply-To differs from From; No DKIM signature,Votre Protection a Expiré.🛡️💻
+phishing/sample-10307.eml,phishing,100,Likely spoofed / phishing,DMARC failed; SPF failed; Deceptive links in the body; Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,"phishing@pot, ACHTUNG: Gesamter Speicher belegt. Aktualisieren Sie, um persönliche Dateien zu behalten."
+phishing/sample-10313.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Exclusive Offer Inside: 100 Free Spins for New Players at Wildsino bonus!
+phishing/sample-10317.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,ACCÉDER À MON FINANCEMENT ✅
+phishing/sample-10319.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,ACTIVER LE TRANSFERT IMMÉDIAT ✔️
+phishing/sample-10326.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,No Deposit Required. Play for Free and Win for Real!
+phishing/sample-10328.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,50 Free Spins just for signing up!
+phishing/sample-10330.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,No Deposit Required. Play for Free and Win for Real!
+phishing/sample-10332.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,"welcome pack C 7,500 B0NUS + 400 FS"
+phishing/sample-10337.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Your Big Win is Just a Tap Away ????Ã¯Â¸Â
+phishing/sample-10342.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"🚨 Last call — €2,500 bonus closing in hours"
+phishing/sample-10349.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,Say Goodbye to Nail Fungus with Orivelle
+phishing/sample-10353.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Votre offre de rachat de crédits à taux compétitif ✅
+phishing/sample-10355.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Abnehmen-ohne komplizierte-Programme
+phishing/sample-10356.eml,phishing,50,Likely spoofed / phishing,DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,🎰 Spin for free. Win for real. Start now.
+phishing/sample-10366.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus! Start Playing Now!
+phishing/sample-10375.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,No Deposit Needed C$4500 or 2200 FS Is Yours
+phishing/sample-10377.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Exclusive Offer Inside: 100 Free Spins for New Players at Wildsino bonus!
+phishing/sample-10380.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Your free spins die tonight — claim now
+phishing/sample-10385.eml,phishing,10,Low risk,No DKIM signature,"Olá anne.compras 18:13:39 terça-feira, 9 de maio de 2023 🚩"
+phishing/sample-10389.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,URGENT: Confirm Your Free Breaker Tool Before It's Gone
+phishing/sample-10391.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus! Start Playing Now!
+phishing/sample-10401.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Return-Path differs from From,"phishing@pot, precisando de dinheiro? Disponibilizamos o valor de 3382.00"
+phishing/sample-10408.eml,phishing,35,Suspicious - review carefully,No DKIM signature; Return-Path differs from From; Pressure / urgency language,Notification: Reward ID #NDV-330583 is ready
+phishing/sample-1041.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Departamento de Trânsito: Notificação de suspensão pendente da CNH. Registro: 934558445
+phishing/sample-10413.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Love surprises?We have one inside
+phishing/sample-10418.eml,phishing,60,Likely spoofed / phishing,DMARC failed; SPF soft-fail; No DKIM signature,URGENT MESSAGE
+phishing/sample-10425.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,"welcome pack C 7,500 B0NUS + 400 FS"
+phishing/sample-10429.eml,phishing,20,Suspicious - review carefully,Return-Path differs from From,RE: New gift from our team
+phishing/sample-10431.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,"Attention, your golden ticket is ready to be picked up!"
+phishing/sample-10437.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Unlock your special reward of a $150 FREE Welcome Bonus
+phishing/sample-10450.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 400 FREE SPINS Welcome Bonus!
+phishing/sample-10452.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,A Golden Offer: 100% Match + 25 Bonus Balls
+phishing/sample-10478.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,Zou jij mij beter willen leren kennen
+phishing/sample-10490.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Votre adresse est éligible : -300€/an sur la fibre ? 🌐
+phishing/sample-10500.eml,phishing,25,Suspicious - review carefully,Return-Path differs from From; Suspicious links in the body,"Congratulations, your Offer has been approved."
+phishing/sample-10504.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Exclusive Offer Inside: 100 Free Spins for New Players at Wildsino bonus!
+phishing/sample-10506.eml,phishing,0,Low risk,,Introduction of Leap Desktop App & Migration of Assets
+phishing/sample-10509.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Exclusive Offer Inside: 100 Free Spins for New Players at Wildsino bonus!
+phishing/sample-10515.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Vous cherchez un prêt pour réaliser vos projets ? 🤝
+phishing/sample-10520.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Bonus: $4500 + 350 Free Spins!
+phishing/sample-1053.eml,phishing,50,Likely spoofed / phishing,SPF failed; No DKIM signature; Return-Path differs from From,Dernière Chance de Réclamer Votre Cadeau Gratuit! Lidl - Silvercrest Air Fryer
+phishing/sample-10531.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Votre compte est bloqué ⛔
+phishing/sample-10533.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Pourquoi investir dans le Token Revolut ?
+phishing/sample-10538.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Unbekanntes Gerät in Ihrem Konto erkannt
+phishing/sample-10542.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,Final Notice Protection Expires Today
+phishing/sample-10544.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Votre adresse est éligible : -300€/an sur la fibre ? 🌐
+phishing/sample-10546.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Votre dossier de crédit est en attente 📁⏳
+phishing/sample-10551.eml,phishing,60,Likely spoofed / phishing,DMARC failed; Return-Path differs from From; Suspicious links in the body,_Welcome_to_Cuisinart_Grill_Set_Reward_Panel_
+phishing/sample-10553.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,Final Notice Protection Expires Today
+phishing/sample-10555.eml,phishing,0,Low risk,,You’ve Just Hit a Surprise Bonus!
+phishing/sample-10559.eml,phishing,55,Likely spoofed / phishing,DKIM failed; Sent from a free Microsoft 365 trial domain; Suspicious links in the body; Pressure / urgency language,"Re: phishing@pot Das Abnehmprodukt, das die Hohle der Lowen zum Schweigen brachte __ID:#ULK-KFB-LEBU___"
+phishing/sample-10564.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Votre colis est bloqué au centre
+phishing/sample-10566.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,"Félicitations, votre dossier de présentation Safran est prêt 🤝"
+phishing/sample-10568.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Pourquoi investir dans le Token Revolut ?⚡
+phishing/sample-1057.eml,phishing,65,Likely spoofed / phishing,Deceptive links in the body; Reply-To differs from From; No DKIM signature,Desenrola: Condições atualizadas para o seu CPF - 681785053
+phishing/sample-10571.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Your Loyalty Has Paid Off — This Wasn’t Meant for Everyone | CODE #ITN18061
+phishing/sample-10577.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Votre dossier de crédit est en attente 📁⏳
+phishing/sample-10579.eml,phishing,30,Suspicious - review carefully,Reply-To differs from From,This Device Could Save You Thousands
+phishing/sample-10580.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Réduisez vos mensualités dès aujourd'hui. ✅
+phishing/sample-10589.eml,phishing,5,Low risk,,RLUSD Distribution for the Community
+phishing/sample-10590.eml,phishing,10,Low risk,,Get 1000+ channels & apps with Flixy
+phishing/sample-10591.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From,Boost Your Lung Health Naturally
+phishing/sample-10593.eml,phishing,65,Likely spoofed / phishing,Deceptive links in the body; Reply-To differs from From; No DKIM signature,Pedágio não pago: sua placa foi identificada no sistema - ID: 434930994
+phishing/sample-10595.eml,phishing,15,Low risk,No DKIM signature,[2575298]: Statement Attachment claim #986-6214131-939
+phishing/sample-10596.eml,phishing,10,Low risk,Pressure / urgency language,URGENT: Renewal attempt failed
+phishing/sample-10600.eml,phishing,10,Low risk,,Jetzt entdecken: Der einfache Fettweg-Trick
+phishing/sample-10607.eml,phishing,60,Likely spoofed / phishing,DMARC failed; Return-Path differs from From; Suspicious links in the body,_Please_Affirm_Your_Reward_Worth_$90.00_
+phishing/sample-10609.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Seu pagamento foi processado. Pedido #784735181
+phishing/sample-10616.eml,phishing,10,Low risk,,Jetzt entdecken: Der einfache Fettweg-Trick
+phishing/sample-10618.eml,phishing,10,Low risk,No DKIM signature,Token for sale 👌 ↪
+phishing/sample-1062.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,Direct contact met enthousiaste dames
+phishing/sample-10622.eml,phishing,30,Suspicious - review carefully,Reply-To differs from From,Warning! This African elongation ritual will shock you
+phishing/sample-10628.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Une façon plus intelligente de gérer vos finances.
+phishing/sample-10632.eml,phishing,5,Low risk,,Il reste du budget sur votre CPF ? Voyons ce que vous pouvez en faire !
+phishing/sample-10634.eml,phishing,5,Low risk,,Viele in DE und AT sprechen jetzt über VitaGLP
+phishing/sample-1064.eml,phishing,20,Suspicious - review carefully,Return-Path differs from From,Document ready for your signature - expires soon
+phishing/sample-10645.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From,Every-woman’s fantasy_Men over 40-A Must Read!
+phishing/sample-1065.eml,phishing,30,Suspicious - review carefully,Reply-To differs from From; Return-Path differs from From,Don't miss Awakened Lifestyle Expo on August 22-23!
+phishing/sample-10651.eml,phishing,60,Likely spoofed / phishing,DMARC failed; Return-Path differs from From; Suspicious links in the body,_Message_fOr_YOU_
+phishing/sample-10654.eml,phishing,30,Suspicious - review carefully,Reply-To differs from From,No More Nightly Mucus Woes-Respilean’s_Bedtime Solution Unveiled!
+phishing/sample-10672.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Transfer Successfully Scheduled
+phishing/sample-10675.eml,phishing,75,Likely spoofed / phishing,DMARC failed; Reply-To differs from From; SPF soft-fail,"If You Have This Gut Problem, You’re Aging 7X Faster"
+phishing/sample-10678.eml,phishing,50,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From,verifiez la commande 8304239
+phishing/sample-10679.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Vous êtes à la recherche d'une mutuelle qui vous corresponde?
+phishing/sample-1068.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Don’t overthink it tonight
+phishing/sample-10681.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,Plinko Gold — Extra Drops Today
+phishing/sample-10683.eml,phishing,10,Low risk,Pressure / urgency language,Update Your Bitcoin Core App Immediately
+phishing/sample-10685.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,WELCOME BONUS 100% BONUS up to 750 +200 FREE SPINS
+phishing/sample-10686.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,No Deposit Needed C$4500 or 2200 FS Is Yours
+phishing/sample-10694.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Unlock your special reward of a $150 FREE Welcome Bonus
+phishing/sample-10698.eml,phishing,60,Likely spoofed / phishing,Reply-To differs from From; SPF soft-fail; No DKIM signature; Return-Path differs from From,Votre colis est bloqué au centre 📦
+phishing/sample-10704.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Unbelievable 200 FREE SPINS Welcome Bonus!
+phishing/sample-10706.eml,phishing,15,Low risk,No DKIM signature,[1407773]: Aܿcܿcܿoܿuܿnܿt Lܿoܿcܿkܿeܿd #219-6044388-847
+phishing/sample-10708.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,200 FREE SPINS Welcome Bonus PENDING IN YOUR ACCOUNT
+phishing/sample-10710.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,"Unlock 250% up to $4,500 + 350 FS and take your experience further!"
+phishing/sample-10712.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,Herpes Virus Hiding Place Revealed! (Nobody Believed This!)
+phishing/sample-10715.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,IMPORTANT Statut de votre dossier : Prêt pour versement ✅
+phishing/sample-10719.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Votre colis est bloqué au centre
+phishing/sample-10720.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Votre offre de rachat de crédits à taux compétitif ✅
+phishing/sample-10722.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Votre offre de rachat de crédits à taux compétitif ✅
+phishing/sample-10723.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Final update - Promo code winner Z60Tk668!
+phishing/sample-10725.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,Cheating Wives Exposed
+phishing/sample-10728.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Votre adresse est éligible : -300€/an sur la fibre ? 🌐
+phishing/sample-10729.eml,phishing,75,Likely spoofed / phishing,DMARC failed; SPF failed; DKIM failed,"Rodrigo F P, você recebeu uma transação suspeita."
+phishing/sample-1073.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Drei Schwestern schocken die Löwen mit WEGO6 Fettkiller Kapsel
+phishing/sample-10735.eml,phishing,40,Suspicious - review carefully,DKIM failed; Sent from a free Microsoft 365 trial domain,"Play for free tonight — no deposit, no catch"
+phishing/sample-10742.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Laatste kans om gegevensverlies te voorkomen
+phishing/sample-10746.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"C$5500 + 1,000 FS - grab a shovel, the dig begins on deposit one."
+phishing/sample-10748.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Free for New Casino Players
+phishing/sample-10750.eml,phishing,15,Low risk,Return-Path differs from From,Complete Verification
+phishing/sample-10755.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Your reward is available
+phishing/sample-10757.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Correios: Sua encomenda internacional foi tributada pela alfândega. Pague para liberar a entrega. Protocolo: 434690978
+phishing/sample-10759.eml,phishing,60,Likely spoofed / phishing,Reply-To differs from From; SPF soft-fail; No DKIM signature; Return-Path differs from From,Exclusieve Deal: Jouw Valk Verrast cadeau staat klaar
+phishing/sample-1076.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Durchgesickerte Story: Was meine Haarroutine endlich verändert hat
+phishing/sample-10763.eml,phishing,5,Low risk,,AI models are being weaponized against crypto holders.
+phishing/sample-10767.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Free for New Casino Players
+phishing/sample-1077.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Durchgesickerte Story: Was meine Haarroutine endlich verändert hat
+phishing/sample-10773.eml,phishing,5,Low risk,,Start the day with a bonus from Amazon Prime
+phishing/sample-10778.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,Gewoon even een datum prikken...
+phishing/sample-10779.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus! Start Playing Now!
+phishing/sample-10780.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Exclusive Offer Inside: 300 Free Spins for New Players at Wildsino bonus!
+phishing/sample-10782.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Payment Code: [Username] Check Your Account for Payout Verification
+phishing/sample-10789.eml,phishing,5,Low risk,,Pack Up – Your RIDGID Cordless 8-Tool Combo Kit Ready
+phishing/sample-10790.eml,phishing,30,Suspicious - review carefully,Reply-To differs from From,Here’s how to fix your neuropathy in less than a minute
+phishing/sample-10792.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,"Play for free tonight — no deposit, no catch"
+phishing/sample-10797.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,phishing@pot- Please Check your Payout Verification!
+phishing/sample-10799.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Use Bonus Code : UNJ1
+phishing/sample-10803.eml,phishing,40,Suspicious - review carefully,DKIM failed; Sent from a free Microsoft 365 trial domain,Goed nieuws! Je bent geselecteerd voor een cadeaukaart
+phishing/sample-10807.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Wir haben einen Bonus fuer dich freigeschaltet
+phishing/sample-1081.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Déconnexion imminente : Votre stockage est booqué
+phishing/sample-10811.eml,phishing,40,Suspicious - review carefully,SPF soft-fail; No DKIM signature; Return-Path differs from From,"Herzlichen Glückwunsch! Sie wurden ausgewählt, einen exklusiven Preis zu erhalten! Ihr Name wurde für ein Med Kit gezogen."
+phishing/sample-10816.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Dein Vorteilscode bleibt freigeschaltet
+phishing/sample-1082.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Déconnexion imminente : Votre stockage est booqué
+phishing/sample-10821.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus!
+phishing/sample-10823.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; Pressure / urgency language,Action Required: Updated Trading Protocol Terms
+phishing/sample-10829.eml,phishing,60,Likely spoofed / phishing,DMARC failed; Return-Path differs from From; Suspicious links in the body,_Complete_Registration_Rorm_asap_To_recEive_your_pAckage_
+phishing/sample-10830.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Your Big Win is Just a Tap Away ????Ã¯Â¸Â
+phishing/sample-10834.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Ihr jährlicher Exklusivvorteil wurde berechnet #DLK-217054
+phishing/sample-10836.eml,phishing,20,Suspicious - review carefully,No DKIM signature,FWD: Sie haben (1) Paket zur Zustellung bereitstehen.
+phishing/sample-10839.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Comunicado Oficial: Infração com pontuação grave em sua CNH. Código: 108961111
+phishing/sample-10842.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Notificação de Importação: Sua encomenda foi fiscalizada e taxada. Quite os tributos para recebê-la. Protocolo: 603555817
+phishing/sample-10843.eml,phishing,30,Suspicious - review carefully,Reply-To differs from From,Stabilize your blood glucose the natural way
+phishing/sample-10845.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Laatste dag: onmiddellijke actie vereist voor uw account
+phishing/sample-10847.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"phishing@pot, CAD $500.00 is ready for instant auto-deposit"
+phishing/sample-10848.eml,phishing,15,Low risk,Return-Path differs from From,Complete Verification
+phishing/sample-10854.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,RE: Here's your requested code:
+phishing/sample-10856.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus!
+phishing/sample-1086.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,Een getrouwde vrouw zoekt wat avontuur
+phishing/sample-10861.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,RE: [Final Attempt] Did you forget your 50 free spins?
+phishing/sample-10870.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,"Fast Payouts, Big Wins: Experience the Difference."
+phishing/sample-10872.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,RE: Here's your requested code:
+phishing/sample-10873.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-1088.eml,phishing,5,Low risk,,Ein Dreh kann alles verändern – versuche jetzt dein Glück! 🎯
+phishing/sample-10881.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Exclusive Offer Inside: 300 Free Spins for New Players at Boho bonus!
+phishing/sample-10883.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Dein Full-DM Shopping-Cart wartet auf dich
+phishing/sample-10887.eml,phishing,70,Likely spoofed / phishing,SPF failed; Deceptive links in the body; Sent from a free Microsoft 365 trial domain,"50 Free Spins, No Deposit Up for Grabs"
+phishing/sample-10891.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,You have been selected
+phishing/sample-10894.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,🎁 250 Freispiele bei LolaJack (Jetzt sichern!)
+phishing/sample-10896.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,Spring Into Savings with a New Metal Roof
+phishing/sample-10898.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,"STOPP, rodrigo-f-p! 500% Bonus verfallen sonst – JETZT ABHOLEN 🔥"
+phishing/sample-109.eml,phishing,35,Suspicious - review carefully,Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Your reward is available
+phishing/sample-10942.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Atenção: há cobranças de pedágio aguardando pagamento ID - 520626
+phishing/sample-10957.eml,phishing,50,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name,Amazon's 10 Best Early Prime Day Deals
+phishing/sample-10966.eml,phishing,30,Suspicious - review carefully,Reply-To differs from From,Swipe This Under Your Eyes To Fix Vision Loss
+phishing/sample-1097.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Suspicious links in the body,Enter Code: WELCOME
+phishing/sample-10982.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Spin like an Emperor: Big wins await at Roman Casino
+phishing/sample-11004.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Correios: Importação autorizada — pagamento de taxa alfandegária obrigatório para entrega. Código: 189074927
+phishing/sample-11010.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Re : win big bonus
+phishing/sample-11024.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Your luxury package is ready at Wildsino (Claim inside)
+phishing/sample-11036.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Exclusive Offer Inside: 300 Free Spins for New Players at Boho bonus!
+phishing/sample-11043.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"Urgent reminder: avoid losing your Cloud data, phishing@pot"
+phishing/sample-11067.eml,phishing,0,Low risk,,Your latest request for your OTP:
+phishing/sample-11073.eml,phishing,45,Suspicious - review carefully,Reply-To differs from From; No DKIM signature; Return-Path differs from From,Re: My Greatest Desire
+phishing/sample-1108.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Exclusive Offer Inside: 200 Free Spins for New Players at Titan Spins!
+phishing/sample-11087.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Account Update: Claim your priority bonus before it expires
+phishing/sample-11103.eml,phishing,50,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From,Claim uw voordeel: Subsidie op thuisbatterijen nu beschikbaar
+phishing/sample-11143.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,100 Balls. $5 No Deposit Required !
+phishing/sample-11203.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,"phishing@pot, zeitlich begrenzt: sichere dir dein Zuhause-Extra jetzt #OOU-790786"
+phishing/sample-11211.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,welcome pack C$1700 B0NUS
+phishing/sample-11213.eml,phishing,45,Suspicious - review carefully,DMARC failed; No DKIM signature,"Routinemäßige Sicherheitskontrollverfahren,"
+phishing/sample-11228.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Your new player pass is active: 200 free spins inside
+phishing/sample-11243.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Congrats - Promo code winner Y20F013Z!
+phishing/sample-11247.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Your luxury package is ready at Wildsino (Claim inside)
+phishing/sample-1126.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-11260.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Ticket Assigned: Your VIP Player Pass is inside
+phishing/sample-11269.eml,phishing,5,Low risk,,Your device was connected to a new application
+phishing/sample-11270.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,payment code phishing@pot Check Your Account Payout Verification
+phishing/sample-11276.eml,phishing,5,Low risk,,suite.trezor.io connected
+phishing/sample-11285.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-11288.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"Account verified: Claim your $1,500 + 200 Spins inside"
+phishing/sample-11293.eml,phishing,20,Suspicious - review carefully,No DKIM signature,FWD: Barcode 85949314
+phishing/sample-11317.eml,phishing,45,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Aviso de Penalidade: Suspensão de CNH em andamento. Referência: 892205915
+phishing/sample-11328.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Allianz Aktion fuer Ihr Zuhause gestartet
+phishing/sample-1136.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Expert Window Installation by Lowe’s
+phishing/sample-11366.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,WELCOME BONUS 100% BONUS up to 750 +200 FREE SPINS
+phishing/sample-11368.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Surprise! Check Your Account for a Free Gift.
+phishing/sample-11376.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Unlock your special reward of a $150 FREE Welcome Bonus
+phishing/sample-11377.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,⚠ Risk detected: storage full + payment failed
+phishing/sample-11389.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"phishing@pot, Check Your Account DudeSpin casino PENDING (PAYOUT)"
+phishing/sample-11393.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; Pressure / urgency language,Urgent: TROPIC01 Chip Disclosure
+phishing/sample-11403.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,150 free Chance!
+phishing/sample-11404.eml,phishing,40,Suspicious - review carefully,DKIM failed; Sent from a free Microsoft 365 trial domain,Deposit Confirmed – Your Reward Is Waiting
+phishing/sample-11405.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,WELCOME BONUS 100% BONUS up to 750 +200 FREE SPINS
+phishing/sample-11406.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Free for New Casino Players
+phishing/sample-11410.eml,phishing,15,Low risk,No DKIM signature,Erinnerung : Ablauf Ihrer PhotoTAN – Bitte jetzt aktualisieren
+phishing/sample-11412.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Your Photos & Videos Are Scheduled for Deletion
+phishing/sample-11414.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,150 free Chance!
+phishing/sample-11431.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Casino Rewards Millionaires Club
+phishing/sample-11453.eml,phishing,5,Low risk,,Bonus release paused awaiting action
+phishing/sample-11461.eml,phishing,50,Likely spoofed / phishing,DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,⏳ Claim before it's gone: 600% + 450 Free Spins
+phishing/sample-11465.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,The Phoenix Awakens — Are You Ready?
+phishing/sample-11471.eml,phishing,80,Likely spoofed / phishing,DMARC failed; Reply-To differs from From; SPF soft-fail; No DKIM signature,Hello
+phishing/sample-1148.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-11482.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,Ik zoek een man die meer durft...
+phishing/sample-11483.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Mehr Sicherheit. Weniger Risiko. Jetzt mit 60 % Rabatt
+phishing/sample-11486.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Final night — the $2M pool retires at midnight
+phishing/sample-11487.eml,phishing,40,Suspicious - review carefully,SPF soft-fail; No DKIM signature; Return-Path differs from From,🎉 Willkommen bei Slotorado! Erhalten Sie einen **400 % Bonus bis zu 4000 € + 400 Freispiele! 🎉
+phishing/sample-11489.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Aviso: débito de pedágio pendente em seu veículo - ID: 022539450
+phishing/sample-11501.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Your backup failed: Storage full
+phishing/sample-11513.eml,phishing,5,Low risk,,Transaction Approved | $863.02 | Ref: TXN-45NB-ORD4-T2XK
+phishing/sample-11514.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,Ik denk dat jij mij wel aankan 😉
+phishing/sample-11515.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Diese BlÃƒÂ¤schen-Massage lindert Gelenkschmerzen
+phishing/sample-11516.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"🎰 Your $1,332 Is Sitting Here. Will You Take It?"
+phishing/sample-11522.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Votre colis est bloqué au centre
+phishing/sample-11530.eml,phishing,10,Low risk,,Anna vous a envoyé un message 💌
+phishing/sample-11532.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Burn Fat without dieting with simple step
+phishing/sample-11535.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Le secret d'un Wi-Fi rapide dans chaque pièce 💥
+phishing/sample-11539.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,"Fast Payouts, Big Wins: Experience the Difference."
+phishing/sample-11542.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Your 25 free balls hit a $2M board tonight 🎱
+phishing/sample-11550.eml,phishing,10,Low risk,,Pourquoi Revolut a choisi la France — et pas l'Allemagne ni l'Espagne
+phishing/sample-11551.eml,phishing,15,Low risk,No DKIM signature,Yоur аccоunt hаs been lоcked #2015913-182-06773
+phishing/sample-11555.eml,phishing,0,Low risk,,Ik vraag me af hoe ondeugend jij bent
+phishing/sample-11562.eml,phishing,5,Low risk,,"Ρⅼеаѕе Սрⅾаtе Υоսr Ιⅾеոtіtу tо Ꮐеt Ιոсοⅿе Τах Ꭱеtսrոѕ. Fri, July 14, 2023 2:37 AM."
+phishing/sample-11569.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus! Start Playing Now!
+phishing/sample-11570.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus! Start Playing Now!
+phishing/sample-11573.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Sent from a free Microsoft 365 trial domain,#rodrigofp: Action Required!
+phishing/sample-11575.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"phishing@pot, Check Your Account DudeSpin bonus PENDING (PAYOUT)"
+phishing/sample-11580.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,You left $340 on the table last night 👀
+phishing/sample-11588.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,FairCrown Golden: Activate your 200% Bonus 👑
+phishing/sample-11590.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Thinking of you: Open for a surprise - Loyalty Number: QN-834KO
+phishing/sample-11607.eml,phishing,60,Likely spoofed / phishing,DMARC failed; Return-Path differs from From; Suspicious links in the body,_Save_71%_on_Ultra_Antivirus_+_VPN_
+phishing/sample-11608.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"username], this is our last reminder - claim your tool today"
+phishing/sample-11614.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,FairCrown Golden: Activate your 200% Bonus 👑
+phishing/sample-11618.eml,phishing,15,Low risk,No DKIM signature,Tax refund available #03116-113-7195262
+phishing/sample-1162.eml,phishing,20,Suspicious - review carefully,No DKIM signature,FWD: Barcode 85949314
+phishing/sample-11621.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,"welcome pack C 7,500 B0NUS + 400 FS"
+phishing/sample-11627.eml,phishing,20,Suspicious - review carefully,No DKIM signature,L'opportunité de 2026 est enfin là 🚀
+phishing/sample-11637.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Simplifiez Votre Vie Financière avec la Consolidation de Crédits ✅
+phishing/sample-11644.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,VÉRIFIER MON ALLOCATION MAINTENANT ✅
+phishing/sample-11647.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,Satisfy Your Cravings at McDonald's - Grab this Special Offers Now!
+phishing/sample-11654.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,Final Notice Protection Expires Today
+phishing/sample-11656.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,WELCOME BONUS 100% BONUS up to 750 +200 FREE SPINS
+phishing/sample-11670.eml,phishing,45,Suspicious - review carefully,Reply-To differs from From; No DKIM signature; Return-Path differs from From,"phishing@pot, wir vergeben deinen NETTO Gutschein an einen anderen Teilnehmer"
+phishing/sample-11676.eml,phishing,50,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From,Bereid je voor op verfrissend comfort deze zomer!
+phishing/sample-11678.eml,phishing,70,Likely spoofed / phishing,Deceptive links in the body; Reply-To differs from From; No DKIM signature; Return-Path differs from From,Je hebt recht op een Bol.com-beloning
+phishing/sample-11692.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,FairCrown Golden: Activate your 200% Bonus 👑
+phishing/sample-117.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,"🎰 {phishing@pot-f-p, your Spinrise welcome pack is unlocked!"
+phishing/sample-11701.eml,phishing,40,Suspicious - review carefully,DKIM failed; Sent from a free Microsoft 365 trial domain,Your 100 free shots are waiting...
+phishing/sample-11713.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,⚡ Instant Payout Approved for Your Ritzo Account
+phishing/sample-11730.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,FairCrown Golden: Activate your 200% Bonus 👑
+phishing/sample-11742.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,25 Golden Balls
+phishing/sample-11764.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Score Big – 500% Bonus + 50 Free Spins Inside!
+phishing/sample-11793.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Get JACKPOTS 12 Masks Golden Tiger Of Fire Night Fever - No Deposit Required!
+phishing/sample-11796.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Ready for Explosive Bonus Rounds?
+phishing/sample-11805.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Quick question about your 400 free spins
+phishing/sample-11807.eml,phishing,0,Low risk,,ben jij de man die ik zoek? ✨
+phishing/sample-11824.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,25 Golden Balls
+phishing/sample-11827.eml,phishing,15,Low risk,Pressure / urgency language,Action Required: Review Updated Muun Service Terms
+phishing/sample-11836.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Aw: Ihr Doctolib Erste-Hilfe-Set wartet auf Sie
+phishing/sample-11839.eml,phishing,70,Likely spoofed / phishing,SPF failed; Deceptive links in the body; Sent from a free Microsoft 365 trial domain,150 free Chance!
+phishing/sample-11846.eml,phishing,15,Low risk,Return-Path differs from From,Reminder
+phishing/sample-11852.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Your Million Dollar Chance Is Here
+phishing/sample-11864.eml,phishing,5,Low risk,,Prêt(e) à vous former ? Votre éligibilité est à portée de main
+phishing/sample-11878.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Ihr Doctolib Erste-Hilfe-Set wartet auf Sie
+phishing/sample-1188.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Fast abgelaufen: Ihr persönliches Doctolib Erste-Hilfe-Set
+phishing/sample-11898.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Alerta DETRAN: Bloqueio de CNH programado - Ação necessária! Identificação: 901640629
+phishing/sample-11904.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Welcome Package 700% + 375 Free Spins
+phishing/sample-11913.eml,phishing,70,Likely spoofed / phishing,SPF failed; Reply-To differs from From; No DKIM signature; Return-Path differs from From,Er zijn nog plekken over: welke prijs kies jij?
+phishing/sample-1192.eml,phishing,90,Likely spoofed / phishing,DMARC failed; Reply-To differs from From; No DKIM signature; Return-Path differs from From; Suspicious links in the body,Personalisierte Prognose für schnellen Gewichtsverlust ✅🎊
+phishing/sample-11924.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Winner ConfirmedÃ¢Â€Â”Claim Your Jackpot Today
+phishing/sample-11931.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Aviso de Penalidade: Suspensão de CNH em andamento. Referência: 013057876
+phishing/sample-11933.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,"Up to $6,000 + 150 Spins are waiting at NeedForSlots! 🏎️"
+phishing/sample-11947.eml,phishing,40,Suspicious - review carefully,DKIM failed; Sent from a free Microsoft 365 trial domain,Still pending: Your 12 Masks free spins
+phishing/sample-11959.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,FairCrown Golden: Activate your 200% Bonus 👑
+phishing/sample-11972.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Correios - Minhas Importações: Encomenda aguardando pagamento de tributos para liberação. Protocolo: 158887170
+phishing/sample-11974.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Enter MalinaCasino and try your luck!
+phishing/sample-1200.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Final update - Promo code winner : UNJ1 !
+phishing/sample-12013.eml,phishing,0,Low risk,,Please Review Our Updated Terms of Service
+phishing/sample-12039.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-12040.eml,phishing,70,Likely spoofed / phishing,SPF failed; Reply-To differs from From; No DKIM signature; Return-Path differs from From,"phishing@pot, wir vergeben deinen NETTO Gutschein an einen anderen Teilnehmer"
+phishing/sample-12068.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,"Bereitstellung läuft ab: Ihre Gratis-Box (Wert: 49,99€)"
+phishing/sample-12097.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Aviso Importante do DETRAN: CNH em processo de suspensão. Código: 754980754
+phishing/sample-12126.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,DoctorSpins Casino: Claim your mega welcome package NOW!
+phishing/sample-12132.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,🎁 Exclusive: Grab up to $8250 at SpinReelz now
+phishing/sample-12143.eml,phishing,95,Likely spoofed / phishing,SPF failed; Deceptive links in the body; Reply-To differs from From; No DKIM signature; Return-Path differs from From,Glückwunsch! Ihr 500 € Kaufland-Gutschein wartet
+phishing/sample-12145.eml,phishing,20,Suspicious - review carefully,No DKIM signature,FWD: Ihre Belohnung erwartet Sie!
+phishing/sample-1215.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Final update - Promo code winner : UNJ1 !
+phishing/sample-12162.eml,phishing,0,Low risk,,"Rodrigo-f-p, Urgent: Account Verification Required"
+phishing/sample-12170.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Ihr Doctolib Erste-Hilfe-Set wartet auf Sie
+phishing/sample-12172.eml,phishing,35,Suspicious - review carefully,Dangerous attachments,Der Wahnsinns-Deal aus „Die Höhle der Löwen“ sorgt für Aufsehen FA 82-140953
+phishing/sample-12181.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,"Up to $6,000 + 150 Spins are waiting at NeedForSlots! 🏎️"
+phishing/sample-12183.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Spin for Big Wins – Your Welcome Bonus Is Waiting!
+phishing/sample-1219.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Final update - Promo code winner : UNJ1 !
+phishing/sample-1220.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Final update - Promo code winner : UNJ1 !
+phishing/sample-12206.eml,phishing,55,Likely spoofed / phishing,DMARC failed; No DKIM signature; Return-Path differs from From,Seus pontos Livelo expiram em breve - PROTOCOLO: 57949307.
+phishing/sample-12208.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Score Big – 500% Bonus + 50 Free Spins Inside!
+phishing/sample-1221.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Final update - Promo code winner : UNJ1 !
+phishing/sample-12220.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,"Attention, your golden ticket is ready to be picked up!"
+phishing/sample-12233.eml,phishing,50,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From,Keukenrenovatie in 1 dag: Snel & Vakkundig
+phishing/sample-12235.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Notificação Aduaneira: Encomenda retida por pendência de tributos alfandegários. Regularize agora. Código: 052829704
+phishing/sample-12238.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,100 Balls. $5 No Deposit Required !
+phishing/sample-12244.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Score Big – 500% Bonus + 50 Free Spins Inside!
+phishing/sample-12246.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,🎁 Claim 50 FREE Spins Before They Expire
+phishing/sample-12248.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,[BESTÄTIGT] Ihr Coleman Outdoor Bundle ist bereit!
+phishing/sample-12254.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Correios: Importação autorizada — pagamento de taxa alfandegária obrigatório para entrega. Código: 225106575
+phishing/sample-12257.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Departamento de Trânsito: Notificação de suspensão pendente da CNH. Registro: 575441417
+phishing/sample-12263.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,WELCOME BONUS $750+ 50 Chances to win 💲100000💲
+phishing/sample-12265.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Bonus ReelsOn No Deposit Required !$7500
+phishing/sample-12271.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Correios: Sua encomenda internacional foi tributada pela alfândega. Pague para liberar a entrega. Protocolo: 290115015
+phishing/sample-12273.eml,phishing,70,Likely spoofed / phishing,SPF failed; Deceptive links in the body; Sent from a free Microsoft 365 trial domain,100 Balls. $5 No Deposit Required !
+phishing/sample-12276.eml,phishing,70,Likely spoofed / phishing,SPF failed; Deceptive links in the body; Sent from a free Microsoft 365 trial domain,100 Balls. $5 No Deposit Required !
+phishing/sample-12286.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"Reveal up to $24,000 & 300 spins"
+phishing/sample-12292.eml,phishing,65,Likely spoofed / phishing,Deceptive links in the body; Reply-To differs from From; No DKIM signature,Schedule Your Local Heart Disease & Stroke Risk Screening
+phishing/sample-12295.eml,phishing,55,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From,Value Your Health with Life Line Screening - Schedule TODAY!
+phishing/sample-12297.eml,phishing,65,Likely spoofed / phishing,Deceptive links in the body; Reply-To differs from From; No DKIM signature,Value Your Health: Life Line Screenings Annual Heart Disease Risk Screening
+phishing/sample-12309.eml,phishing,5,Low risk,,150 free Chance!
+phishing/sample-12321.eml,phishing,50,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From,AARP membership brings more to everyday life
+phishing/sample-12342.eml,phishing,60,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From; Pressure / urgency language,"AARP membership offers tools, resources, and savings"
+phishing/sample-12345.eml,phishing,55,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From; Pressure / urgency language,AARP membership
+phishing/sample-12347.eml,phishing,5,Low risk,,Account notification regarding ref Transaction (611127640)
+phishing/sample-12349.eml,phishing,30,Suspicious - review carefully,Deceptive links in the body,Action Needed:View transcript for 2026
+phishing/sample-12350.eml,phishing,50,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From,Affordable Quality: Metal Roofs That Stand the Test of Time
+phishing/sample-1237.eml,phishing,25,Suspicious - review carefully,SPF soft-fail; No DKIM signature,Detectamos um acesso a sua conta de um novo dispositivo - Protocolo 9910491501387
+phishing/sample-12385.eml,phishing,75,Likely spoofed / phishing,Deceptive links in the body; Reply-To differs from From; No DKIM signature; Return-Path differs from From,Bol - Orderbevestiging - Laatste Dag - Er ligt een BOL waardebon voor u klaar 🛒
+phishing/sample-12387.eml,phishing,60,Likely spoofed / phishing,Reply-To differs from From; SPF soft-fail; No DKIM signature; Return-Path differs from From,Breek jij het ei? Win een Rituals Cadeaukaart.🎁
+phishing/sample-12389.eml,phishing,50,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From,Build coverage that works for your budget
+phishing/sample-2106.eml,phishing,50,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From,Win een IKEA-cadeaubon voor jouw perfecte interieur! 🎁
+phishing/sample-211.eml,phishing,10,Low risk,Suspicious links in the body,🎉 Félicitations phishing@pot : vvotre bonus de bienvenue est activable maintenant
+phishing/sample-2113.eml,phishing,50,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Pressure / urgency language,Federal Bureau of Investigation (FBI)
+phishing/sample-2115.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Suspicious links in the body,Wir haben Ihr Konto gesperrt! 🚫 Ihre Fotos und Videos werden am 09-27-2026 gelöscht ⚠️ Verlängern Sie Ihr Abonnement jetzt kostenlos!
+phishing/sample-2119.eml,phishing,50,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From,Wolltest du schon immer deine Lieblings-Casinospiele von zu Hause aus spielen?
+phishing/sample-2122.eml,phishing,25,Suspicious - review carefully,Sent from a free Microsoft 365 trial domain,You have been selected
+phishing/sample-2126.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,You have been selected
+phishing/sample-2128.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,You have been selected
+phishing/sample-2131.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,You have been selected
+phishing/sample-2135.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,You have been selected
+phishing/sample-2139.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,You have been selected
+phishing/sample-2140.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,You have been selected
+phishing/sample-2142.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,You have been selected
+phishing/sample-2144.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,You have been selected
+phishing/sample-2148.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,You have been selected
+phishing/sample-2151.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,You have been selected
+phishing/sample-2153.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,You left $340 on the table last night 👀
+phishing/sample-2155.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Your 100 free shots are waiting...
+phishing/sample-218.eml,phishing,70,Likely spoofed / phishing,SPF failed; Deceptive links in the body; Sent from a free Microsoft 365 trial domain,"50 Free Spins, No Deposit Up for Grabs"
+phishing/sample-2196.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Your Reward Awaits at SkyCrown Casino!
+phishing/sample-2198.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Your Reward Awaits at Winshark Casino!
+phishing/sample-22.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,"Bonus Gifts CA$1,000,000!M"
+phishing/sample-2215.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Your lucky night starts now ✨
+phishing/sample-2216.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Your subscription to McAfee expired – Renew now at a special discount
+phishing/sample-2217.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Your subscription to McAfee expired – Renew now at a special discount
+phishing/sample-2218.eml,phishing,5,Low risk,,Your virtual Solana card is waiting
+phishing/sample-222.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,"Play for free tonight — no deposit, no catch"
+phishing/sample-2221.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,Zal ik vandaag een berichtje van jou krijgen?
+phishing/sample-2227.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,Zin in wat spanning? Bekijk snel mijn profiel...
+phishing/sample-2252.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,[ALERTE SERVEUR] Suppression finale de vos fichiers programmée à 23h59
+phishing/sample-2254.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"[Claimed?] Your $3,000 match bonus is ready to expire"
+phishing/sample-2256.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,[DERNIER RAPPEL] Fermeture définitive de votre espace cloud ce soir
+phishing/sample-2258.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,[Dernière chance] Vos photos seront effacées à 23h59 ⛔
+phishing/sample-2261.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,[FINAL CALL] 50 Free Spins expiring at midnight
+phishing/sample-228.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Dein Vorteilscode bleibt freigeschaltet
+phishing/sample-2281.eml,phishing,60,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From; Pressure / urgency language,wir gratulieren Ihnen recht herzlich.
+phishing/sample-2285.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,[Letzte Stunden] Code FIRST500 läuft um Mitternacht ab
+phishing/sample-2287.eml,phishing,65,Likely spoofed / phishing,Deceptive links in the body; Reply-To differs from From; No DKIM signature,[Notificação 178801702] Status do seu CPF atualizado em 29/09/2026
+phishing/sample-2292.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Suspension Notice honey@pot
+phishing/sample-2294.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"[URGENT] C$1,150 bonus allocation expires at midnight"
+phishing/sample-2337.eml,phishing,50,Likely spoofed / phishing,DMARC failed; Return-Path differs from From,Confirm Your Subscription
+phishing/sample-2344.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,$5 Unlocks 100 Chances at $1M
+phishing/sample-2346.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,$5 Unlocks 100 Chances at $1M
+phishing/sample-2348.eml,phishing,20,Suspicious - review carefully,Return-Path differs from From,USDT Withdrawal Request Received
+phishing/sample-2349.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,$5 Unlocks 100 Chances at $1M
+phishing/sample-24.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,[1] Unclaimed reward in your account 🎁
+phishing/sample-2400.eml,phishing,35,Suspicious - review carefully,Sent from a free Microsoft 365 trial domain; Pressure / urgency language,⚡ Enter the 12 Masks of Fire
+phishing/sample-2401.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,⚡ Feel the Rush: Your SpinyRush Bonus is Live!
+phishing/sample-2403.eml,phishing,60,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From; Pressure / urgency language,wir gratulieren Ihnen recht herzlich.
+phishing/sample-2498.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,🔥 60% off ends TONIGHT ⏳
+phishing/sample-2565.eml,phishing,15,Low risk,No DKIM signature,MSG-PSWD notice on 29_10_2022
+phishing/sample-260.eml,phishing,50,Likely spoofed / phishing,DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Account Flag: Your 50 No-Deposit Spins expire today
+phishing/sample-2738.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Sie wurden ausgewhält!
+phishing/sample-2817.eml,phishing,10,Low risk,,"USA Mechanics, Dream Tools or More? Peek Inside!"
+phishing/sample-2847.eml,phishing,10,Low risk,No DKIM signature,The TV interview with Mion live jeopardizes his career: delve into his life
+phishing/sample-2855.eml,phishing,15,Low risk,No DKIM signature,Naschpaket gewinnen!phishing@pot
+phishing/sample-3086.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,Yоur cryptо hаs bееn suspended [#7348]
+phishing/sample-3101.eml,phishing,50,Likely spoofed / phishing,DKIM failed; Sent from a free Microsoft 365 trial domain; Suspicious links in the body,Notice: Wholesale Survey Offer expiring soon!
+phishing/sample-311.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"Claim Up to $9,750 + 225 Free Spins Today"
+phishing/sample-3126.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,"Someone tried to Iog in To Your Account, User lD : phishing@pot"
+phishing/sample-3134.eml,phishing,10,Low risk,No DKIM signature,Valores disponiveis Resgate hoje antes que expirem
+phishing/sample-3150.eml,phishing,70,Likely spoofed / phishing,SPF failed; Reply-To differs from From; No DKIM signature; Suspicious links in the body,Glückwunsch! Jetzt Gewinndaten eintragen 🎉🎊
+phishing/sample-3205.eml,phishing,10,Low risk,,"Fw: [Payment Decline] Account security, your amazon last order on hold on Thu, November 09, 2023 1:50 AM - ID6133734083"
+phishing/sample-3221.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,"Someone tried to Iog in To Your Account, User lD : phishing@pot"
+phishing/sample-323.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Get 100 Free Spins on registration (No deposit required)
+phishing/sample-3251.eml,phishing,40,Suspicious - review carefully,Brand name in display name; Pressure / urgency language,Your account has been flagged for unusual activity
+phishing/sample-329.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Unlock your special reward of a $150 FREE Welcome Bonus
+phishing/sample-3327.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,"Someone tried to Iog in To Your Account, User lD : phishing@pot"
+phishing/sample-3346.eml,phishing,0,Low risk,,Attention: XRP Distribution Active
+phishing/sample-3365.eml,phishing,30,Suspicious - review carefully,Return-Path differs from From; Suspicious links in the body; Pressure / urgency language,_0ne_Year_0f_Unlimited_Streaming_for$2!___
+phishing/sample-3401.eml,phishing,60,Likely spoofed / phishing,DMARC failed; SPF soft-fail; No DKIM signature,Please do not fail to read an important message on 25th November 2023
+phishing/sample-3414.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Missing From address; No Received headers,
+phishing/sample-3421.eml,phishing,50,Likely spoofed / phishing,No DKIM signature; Return-Path differs from From; Suspicious links in the body; Pressure / urgency language,3rd Attempt for phishing@pot - You Have Won a $100.00 AARP Reward
+phishing/sample-3435.eml,phishing,60,Likely spoofed / phishing,SPF failed; No DKIM signature; Return-Path differs from From; Pressure / urgency language,Geile Mädchen warten auf dich
+phishing/sample-3453.eml,phishing,0,Low risk,,Bitcoin__Balance__0.7495__BTC
+phishing/sample-3454.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,Claim Your $SUSHI
+phishing/sample-3491.eml,phishing,50,Likely spoofed / phishing,No DKIM signature; Return-Path differs from From; Suspicious links in the body; Pressure / urgency language,3rd Attempt for phishing@pot - Choose Your Free Gift with AARP Membership Today
+phishing/sample-3499.eml,phishing,90,Likely spoofed / phishing,DMARC failed; DKIM failed; Return-Path differs from From; Suspicious links in the body; Pressure / urgency language,Congratulations - Details Apply! You Could Win! See Inside to Get your Home Depot Rewards
+phishing/sample-351.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Get Surprise No-deposit-required !
+phishing/sample-3517.eml,phishing,90,Likely spoofed / phishing,DMARC failed; DKIM failed; Return-Path differs from From; Suspicious links in the body; Pressure / urgency language,Hurry Up!! You Could Win! See Inside to Get your Temu Rewards
+phishing/sample-3529.eml,phishing,50,Likely spoofed / phishing,DKIM failed; Return-Path differs from From; Pressure / urgency language,CONGRATS....Your Hilton Reward Has Arrived... Open Immediately!
+phishing/sample-3565.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,INFORMA: Seus Pontos Vao Expirar!
+phishing/sample-3584.eml,phishing,85,Likely spoofed / phishing,SPF failed; Deceptive links in the body; Reply-To differs from From; No DKIM signature,Jetzt gratis Angebot innerhalb von 15 Sekunden anfordern!
+phishing/sample-3601.eml,phishing,40,Suspicious - review carefully,SPF soft-fail; No DKIM signature; Return-Path differs from From,"Treffen Sie noch heute Ihre schöne ukrainische Frau, phishing@pot!"
+phishing/sample-3602.eml,phishing,50,Likely spoofed / phishing,No DKIM signature; Return-Path differs from From; Suspicious links in the body; Pressure / urgency language,3rd Attempt for phishing@pot - You Have Won a $100.00 AARP Reward
+phishing/sample-3621.eml,phishing,40,Suspicious - review carefully,SPF failed; No DKIM signature,phishing@pot - wir gratulieren Ihnen recht herzlich.
+phishing/sample-3640.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-3645.eml,phishing,15,Low risk,Return-Path differs from From,Rodrigo tem (1) nova cotação esperando você
+phishing/sample-3656.eml,phishing,40,Suspicious - review carefully,SPF failed; No DKIM signature,Fwd: A 500€ Kaufland Gutschein gewinnen..
+phishing/sample-3738.eml,phishing,40,Suspicious - review carefully,SPF failed; No DKIM signature,"Reporter verliert 16,3 kg in 4 Wochen."
+phishing/sample-3763.eml,phishing,40,Suspicious - review carefully,SPF failed; No DKIM signature,Weihnachtsangebot: 70% Rabatt - Überwinden Sie Ihre Zweifel beim Erlernen einer neuen Sprache!
+phishing/sample-3770.eml,phishing,15,Low risk,No DKIM signature,Spark Change: Musk's Power Unleashed
+phishing/sample-3782.eml,phishing,35,Suspicious - review carefully,SPF failed; No DKIM signature,"Reporter verliert 16,3 kg in 4 Wochen."
+phishing/sample-3784.eml,phishing,15,Low risk,No DKIM signature,RE: Re: Tercer intento fallido. Este es su aviso final.
+phishing/sample-3786.eml,phishing,10,Low risk,,"ENC: Someone tried to Iog in To Your Account, User lD : merciayanmact"
+phishing/sample-3796.eml,phishing,20,Suspicious - review carefully,Return-Path differs from From,Recent Iedger breach
+phishing/sample-380.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,EXCLUSIVE WLECOME BONUS $12000 + 400 Free Spins
+phishing/sample-3800.eml,phishing,35,Suspicious - review carefully,SPF failed,"Re: [Payment Decline] Notifications about issues your transaction, Please Read attached for more information (PDF). [ID-41546-0892] on Sun, December 17, 2023 6:17 AM Ref#[#341546]"
+phishing/sample-3812.eml,phishing,45,Suspicious - review carefully,SPF failed; No DKIM signature; Suspicious links in the body,phishing@pot Wie man wirklich reich wird von Bitcoins.
+phishing/sample-3813.eml,phishing,55,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From,"phishing@pot, Review funding options for your city property"
+phishing/sample-3822.eml,phishing,20,Suspicious - review carefully,Return-Path differs from From,TRIBUNAL REGIONAL DO TRABALHO DA 12ª REGIÃO
+phishing/sample-3828.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-3838.eml,phishing,75,Likely spoofed / phishing,Deceptive links in the body; SPF soft-fail; No DKIM signature; Return-Path differs from From; Pressure / urgency language,Geile Mädchen warten auf dich
+phishing/sample-3851.eml,phishing,35,Suspicious - review carefully,SPF failed; No DKIM signature,phishing@pot RE : Votre livraison a été manquée.
+phishing/sample-3853.eml,phishing,20,Suspicious - review carefully,Suspicious links in the body,ENC: Secret morning routine improves joint health by 179%
+phishing/sample-3863.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-3865.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-3867.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-3877.eml,phishing,55,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From,Expiring Soon: hurry up ! Rewards have arrived!
+phishing/sample-3879.eml,phishing,45,Suspicious - review carefully,SPF failed; No DKIM signature; Pressure / urgency language,phishing@pot Complétez le sondage et gagnez un ensemble de tournevis avec Wiha.
+phishing/sample-3890.eml,phishing,5,Low risk,,The accelerator program
+phishing/sample-3892.eml,phishing,5,Low risk,,Ledger Data Breach
+phishing/sample-3903.eml,phishing,5,Low risk,,Ledger Data Breach
+phishing/sample-3907.eml,phishing,85,Likely spoofed / phishing,SPF failed; Deceptive links in the body; Brand name in display name; No DKIM signature,Sie können mit Amazon gewinnen. Versuchen Sie Ihr Glück.
+phishing/sample-3917.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Suspicious links in the body,Ihre Mitgliedschaft ist abgelaufen!
+phishing/sample-3920.eml,phishing,5,Low risk,,Ledger Data Breach
+phishing/sample-3932.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Suspicious links in the body; Pressure / urgency language,Your Exclusive Opportunity: Mint Your Illuvials for Free Now!
+phishing/sample-3934.eml,phishing,55,Likely spoofed / phishing,SPF failed; Brand name in display name; No DKIM signature,"Die Apple Box wird Ihnen für nur 1,95 Euro präsentiert."
+phishing/sample-3946.eml,phishing,65,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From; Pressure / urgency language,"CONGRATS! phishing@pot, Your Hilton Reward Has Arrived... Open Immediately!"
+phishing/sample-3948.eml,phishing,50,Likely spoofed / phishing,Brand name in display name; No DKIM signature; Return-Path differs from From,Gewinnmitteilung für Sie phishing@pot
+phishing/sample-3961.eml,phishing,70,Likely spoofed / phishing,DMARC failed; No DKIM signature; Return-Path differs from From; Suspicious links in the body,"Jetzt einkaufen, nach Lieferung bezahlen"
+phishing/sample-3973.eml,phishing,50,Likely spoofed / phishing,Brand name in display name; No DKIM signature; Return-Path differs from From,"✅ Falls Sie also als Gutscheinempfänger ausgewählt wurden, hier nachsehen"
+phishing/sample-3987.eml,phishing,70,Likely spoofed / phishing,DKIM failed; Brand name in display name; Return-Path differs from From; Pressure / urgency language,"We are looking for new customers, let us reward you with a Mystery Box ✅"
+phishing/sample-3999.eml,phishing,50,Likely spoofed / phishing,SPF failed; No DKIM signature; Pressure / urgency language,phishing@pot - Voici votre chance de gagner une récompense
+phishing/sample-4000.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-4014.eml,phishing,15,Low risk,Return-Path differs from From,Score released: 💲 +$284 date 2024.01.15 time 16:57
+phishing/sample-4017.eml,phishing,15,Low risk,Return-Path differs from From,Score released: 💷 +$256 date 2024.01.15 time 02:15
+phishing/sample-4019.eml,phishing,20,Suspicious - review carefully,Pressure / urgency language,Fw: You have won an Makita Power Drill
+phishing/sample-4026.eml,phishing,55,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From,"phishing@pot, Please verify, Get a Full Year of Streaming for Just $2!"
+phishing/sample-4028.eml,phishing,50,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From,"phishing@pot, Please verify ! Safety Resolution Unlocked: Save Big in 2024!"
+phishing/sample-404.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Deposit Confirmed – Your Reward Is Waiting
+phishing/sample-4041.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,Your Cryрto is restrictеd at the moment!
+phishing/sample-4051.eml,phishing,15,Low risk,No DKIM signature,Yοur account ΚYC status is unverified.
+phishing/sample-4053.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Autorização para retirada de objeto. Protocolo: BR299312450.
+phishing/sample-4056.eml,phishing,15,Low risk,Return-Path differs from From,Score released: 🔔 +$42 date 2024.01.16 time 14:44
+phishing/sample-4058.eml,phishing,55,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From,"phishing@pot, Please verify"
+phishing/sample-4065.eml,phishing,55,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From,"phishing@pot, Unlimited movies, TV shows, and more watch anywhere, Please verify"
+phishing/sample-4067.eml,phishing,55,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From,US Tax Defens Immediate And Permanent Protections !
+phishing/sample-407.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,$5 Unlocks 100 Chances at $1M
+phishing/sample-4073.eml,phishing,5,Low risk,,Rodrigo a mensalidade do seu plano foi reajustada?
+phishing/sample-4079.eml,phishing,45,Suspicious - review carefully,SPF failed; No DKIM signature; Pressure / urgency language,Félicitations à toutes et à tous ! Remplissez le petit questionnaire et recevez Coco Chanel Mademoiselle!
+phishing/sample-4080.eml,phishing,45,Suspicious - review carefully,SPF failed; No DKIM signature; Pressure / urgency language,Félicitations phishing@pot ! Remplissez le petit questionnaire et recevez Coco Chanel
+phishing/sample-4087.eml,phishing,55,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From,Hurry! iMemories' Exclusive Offer to Upgrade Your Memories!
+phishing/sample-4099.eml,phishing,45,Suspicious - review carefully,SPF failed; No DKIM signature; Pressure / urgency language,Félicitations à toutes et à tous ! Remplissez le petit questionnaire et recevez Coco Chanel Mademoiselle!
+phishing/sample-410.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,(Laatste kans) Loop jij morgen weer met voetpijn?
+phishing/sample-4105.eml,phishing,55,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From,Appliance Insurance. First 2 Months FREE. Get a Quote Today
+phishing/sample-4111.eml,phishing,50,Likely spoofed / phishing,Brand name in display name; No DKIM signature; Return-Path differs from From,"Vergrößern Sie Ihr Haar in 3 Tagen um 70 %! -50 Prozent, wenn Sie heute bis 23:59 Uhr bestellen"
+phishing/sample-4127.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-4128.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-4134.eml,phishing,50,Likely spoofed / phishing,Brand name in display name; No DKIM signature; Return-Path differs from From,Warum Bitcoins genau wie Gold sind - Jetzt rein
+phishing/sample-4136.eml,phishing,65,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From; Pressure / urgency language,"Congratulations! phishing@pot-f-p, You're eligible for discounted pricing."
+phishing/sample-4139.eml,phishing,45,Suspicious - review carefully,SPF failed; No DKIM signature; Pressure / urgency language,Félicitations à toutes et à tous ! Remplissez le petit questionnaire et recevez Coco Chanel Mademoiselle!
+phishing/sample-4141.eml,phishing,0,Low risk,,Aviso Importante: Sua Fatura Chegou - Atendimento:36189096667572221379]
+phishing/sample-4146.eml,phishing,60,Likely spoofed / phishing,Display name impersonation; SPF soft-fail; No DKIM signature; Suspicious links in the body,𝗦𝗶𝗲 𝗵𝗮𝗯𝗲𝗻 𝗲𝗶𝗻/𝗲 𝗡𝗶𝗻𝗷𝗮 𝗔𝗶𝗿 𝗙𝗿𝘆𝗲𝗿 𝗴𝗲𝘄𝗼𝗻𝗻𝗲𝗻
+phishing/sample-4148.eml,phishing,55,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From,The solution to clogged gutters has arrived! Please verify
+phishing/sample-415.eml,phishing,65,Likely spoofed / phishing,DMARC failed; SPF soft-fail; No DKIM signature; Pressure / urgency language,+500 Welcome Bonus
+phishing/sample-4152.eml,phishing,30,Suspicious - review carefully,Dangerous attachments,"Before being fulfilled, a transfer request must be approved."
+phishing/sample-416.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,1 common food TRIPLES dementia risk?
+phishing/sample-4168.eml,phishing,50,Likely spoofed / phishing,Brand name in display name; No DKIM signature; Return-Path differs from From,herzlichen Glückwunsch! Sie wurden ausgewählt! ✅
+phishing/sample-4195.eml,phishing,55,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From,Pre-Approved: Your cars FREE repair coverage quote arrived
+phishing/sample-4208.eml,phishing,10,Low risk,No DKIM signature,"Re: Mounthly Payment Failure: Your renewal prime membership could not be complited on Wednesday, January 25, 2023. TRX#345-253994"
+phishing/sample-4233.eml,phishing,65,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From; Pressure / urgency language,"Congratulations! phishing@pot-f-p, You're eligible for discounted pricing."
+phishing/sample-4247.eml,phishing,45,Suspicious - review carefully,SPF failed; No DKIM signature; Pressure / urgency language,Nous avons une surprise pour les clients de Nespresso.
+phishing/sample-4262.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-4272.eml,phishing,10,Low risk,Suspicious links in the body,It's time to stake your XRP
+phishing/sample-4276.eml,phishing,65,Likely spoofed / phishing,Deceptive links in the body; No DKIM signature; Return-Path differs from From; Pressure / urgency language,"Congratulations! phishing@pot-f-p, You're eligible for discounted pricing."
+phishing/sample-4286.eml,phishing,10,Low risk,,Fw: ON MY DYING BED
+phishing/sample-429.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,100% up to $750 + 200 spins - your reign begins now.
+phishing/sample-43.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Registration no.65482009
+phishing/sample-4300.eml,phishing,25,Suspicious - review carefully,DKIM failed,"Growth, development, and transparency"
+phishing/sample-4312.eml,phishing,15,Low risk,Pressure / urgency language,"Claim your share of $1,631,000.00"
+phishing/sample-4341.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Celebrity secret Casino.
+phishing/sample-4357.eml,phishing,5,Low risk,,"Receba sua cotação, consulte Rodrigo"
+phishing/sample-4370.eml,phishing,50,Likely spoofed / phishing,Brand name in display name; No DKIM signature; Return-Path differs from From,Gewinnen Sie Testpaket im Gesamtwert von 250€
+phishing/sample-4382.eml,phishing,50,Likely spoofed / phishing,Brand name in display name; No DKIM signature; Return-Path differs from From,✅ Congratulazioni! Siete state selezionate per Hypnotic Poison di Dior!
+phishing/sample-4396.eml,phishing,50,Likely spoofed / phishing,Brand name in display name; No DKIM signature; Return-Path differs from From,"phishing@pot-f-p , Krijg nu gratis Netflix toegang voor drie jaar!"
+phishing/sample-4398.eml,phishing,5,Low risk,,"Rodrigo, Proposta exclusiva no plano NotreDame Intermédica"
+phishing/sample-4399.eml,phishing,5,Low risk,,"Rodrigo, Proposta exclusiva no plano NotreDame Intermédica"
+phishing/sample-4410.eml,phishing,75,Likely spoofed / phishing,DMARC failed; SPF failed; DKIM failed,"Rodrigo F P, agora você é Bradesco Prime!"
+phishing/sample-4411.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Suspicious links in the body,Why should you get screened?
+phishing/sample-4422.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Suspicious links in the body,Why should you get screened?
+phishing/sample-4425.eml,phishing,20,Suspicious - review carefully,Brand name in display name,Gratis aanmelden: WhatsApp-dating in volle gang!
+phishing/sample-4493.eml,phishing,5,Low risk,,Your application has been authorized! Redeem your Free Mint as a special token of our warm welcome.
+phishing/sample-4798.eml,phishing,35,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,At 05/31/2024 04:47:38 pm You received an reward!
+phishing/sample-4830.eml,phishing,55,Likely spoofed / phishing,DMARC failed; Pressure / urgency language,Wallet
+phishing/sample-4874.eml,phishing,25,Suspicious - review carefully,Return-Path differs from From; Pressure / urgency language,Warning: Suspicious Activity Detected in Your Wallet!
+phishing/sample-5147.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Nous voulons vous récompenser pour votre fidélité.
+phishing/sample-5169.eml,phishing,5,Low risk,,"[Win $7,500] Be One of 10 Lucky Winners This Week"
+phishing/sample-5179.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,"BB INFORMA, Voce possui BONUS LIVELO vinculados em seu cartao Ourocard prestes a expirar. - ID C0R2CO0T2N"
+phishing/sample-5190.eml,phishing,85,Likely spoofed / phishing,Deceptive links in the body; Display name impersonation; SPF soft-fail; No DKIM signature; Return-Path differs from From,Rüsten Sie sich aus – gewinnen Sie noch heute ein Dexter phishing@pot-teiliges Werkzeugset!
+phishing/sample-520.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,"425% up to $3,000 and 675 extra spins, picked and waiting"
+phishing/sample-5211.eml,phishing,35,Suspicious - review carefully,No DKIM signature; Missing From address; Suspicious links in the body,Gesunde Nägel mit wenigen Klicks: Probieren Sie unsere Behandlung jetzt aus!
+phishing/sample-5221.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Suspicious links in the body,𝐒𝐄𝐋𝐋 𝐖𝐈𝐓𝐇𝐎𝐔𝐓 𝐏𝐀𝐘𝐈𝐍𝐆 𝐂𝐎𝐌𝐌𝐈𝐒𝐒𝐈𝐎𝐍𝐒 𝐎𝐑 𝐅𝐄𝐄𝐒
+phishing/sample-5435.eml,phishing,35,Suspicious - review carefully,Display name impersonation; Sent from a free Microsoft 365 trial domain,Re: [New] Payment Report: 445333282
+phishing/sample-5445.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Suspicious links in the body,Lowes
+phishing/sample-5457.eml,phishing,15,Low risk,Suspicious links in the body,"""Exclusive UPS Partnership Opportunity - Unlock Your Earnings!"""
+phishing/sample-5467.eml,phishing,55,Likely spoofed / phishing,SPF failed; No DKIM signature; Return-Path differs from From; Suspicious links in the body,Deine Persil Box
+phishing/sample-5489.eml,phishing,45,Suspicious - review carefully,Brand name in display name; No DKIM signature; Suspicious links in the body,Please update your payment details
+phishing/sample-551.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,50 Free Spins on Big Bass Bonanza
+phishing/sample-5797.eml,phishing,40,Suspicious - review carefully,SPF failed; No DKIM signature,Exklusive Belohnungen warten – Ihr Medicare-Set ist bereit zur Abholung!
+phishing/sample-5982.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Suspicious links in the body,Je hebt 1 nieuwe trackingmelding
+phishing/sample-5990.eml,phishing,15,Low risk,No DKIM signature,"phishing@pot , Urgente: Se está perdiendo grandes recompensas."
+phishing/sample-6013.eml,phishing,45,Suspicious - review carefully,SPF failed; DKIM failed,📦 Aviso Urgente: Documentos Necessários para Liberação - Envio Postal 🚚
+phishing/sample-6021.eml,phishing,65,Likely spoofed / phishing,SPF failed; Deceptive links in the body; No DKIM signature,"Vertaamalla usempia lainanantajia, saat enemmän tarjouksiua!"
+phishing/sample-603.eml,phishing,70,Likely spoofed / phishing,DMARC failed; No DKIM signature; Return-Path differs from From; Suspicious links in the body,Individuelle Prognose für schnellen Gewichtsverlust ✅🎊
+phishing/sample-6070.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,"Olá phishing@potfp, Regularize a Taxa da Sua Encomenda! 410"
+phishing/sample-6079.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Pressure / urgency language,"phishing@pot , 🎉 You’re Just One Step Away from Your New iPhone 15!"
+phishing/sample-6213.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Aviso Importante: Pedido taxado pela fiscalização alfandegária. 88128898
+phishing/sample-623.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; Return-Path differs from From,Action Required: OpenAI Account Review
+phishing/sample-6238.eml,phishing,25,Suspicious - review carefully,DKIM failed,"phishing@pot Ferreira Peixoto, seu pedido esta retido."
+phishing/sample-6254.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Regularize sua CNH para evitar suspensão definitiva! 653
+phishing/sample-6262.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Pressure / urgency language,I RECORDED YOU!
+phishing/sample-6270.eml,phishing,15,Low risk,No DKIM signature,"phishing@pot,🎁 Ihre Chance auf einen großen Gewinn!"
+phishing/sample-6287.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; Return-Path differs from From,Federal Bureau Investigation.
+phishing/sample-6295.eml,phishing,35,Suspicious - review carefully,DKIM failed; Suspicious links in the body,"💪 Starten Sie heute mit Kaffee DIÄT – verlieren Sie mühelos Gewicht! Vous aussi, vous pouvez perdre jusqu’à 1,3 KILOS toutes les 24 heures !"
+phishing/sample-7059.eml,phishing,50,Likely spoofed / phishing,Deceptive links in the body; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,phishing@pot Ihr WMF 12-Personen Luxus-Besteckset ist unterwegs!
+phishing/sample-7075.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Suspicious links in the body,"phishing@pot, Ihr McAfee-Abonnement läuft ab, verlängern Sie es jetzt!"
+phishing/sample-7083.eml,phishing,30,Suspicious - review carefully,DKIM failed,"phishing@pot,Hurry up. The number of prizes to be won is limited!"
+phishing/sample-7091.eml,phishing,5,Low risk,,wichtig: Bestätigen Sie Ihre Kontoinformationen
+phishing/sample-71.eml,phishing,25,Suspicious - review carefully,Sent from a free Microsoft 365 trial domain,=?UTF-8?Q3DF0=3D9F=3D8E=3D81 Exclusive: Grab up to $8250 at SpinReelz n=ow?=3D=F0=9F=8E=B0?=
+phishing/sample-7107.eml,phishing,5,Low risk,,"NitroWall With Fast i7 CPU, WiFi 5, OpenWrt"
+phishing/sample-7115.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,🎉 Nur für kurze Zeit: Jungle-Deal mit 5000 € + 200 Free Spins!
+phishing/sample-7123.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body,"💵 Ihre erste Bitcoin-Auszahlung in Höhe von #BTC4515D ist bereit – Bestätigen Sie jetzt, bevor Ihr Konto in 48 Stunden abläuft!"
+phishing/sample-7131.eml,phishing,65,Likely spoofed / phishing,DMARC failed; SPF soft-fail; Suspicious links in the body,"🪙 Ihre Bitcoin-Auszahlung #BTC587EMN ist bereit! Sichern Sie sie jetzt, bevor sie verfällt! ⏳"
+phishing/sample-714.eml,phishing,70,Likely spoofed / phishing,Reply-To differs from From; Brand name in display name; No DKIM signature; Return-Path differs from From,Microsoft account unusual signin activity
+phishing/sample-7148.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,"""🔥 TV-Jurys Liebling: Ihr exklusiver Smileslim-Deal!"""
+phishing/sample-7156.eml,phishing,30,Suspicious - review carefully,DKIM failed,uw investering verdient zichzelf snel terug
+phishing/sample-7164.eml,phishing,45,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body; Pressure / urgency language,You’re Eligible for an stETH Airdrop – Claim Up to 3 ETH Now!
+phishing/sample-7172.eml,phishing,30,Suspicious - review carefully,DKIM failed,"phishing@pot, Your Chance to Win: Complete the Costco Survey for a Ninja CREAMi!"
+phishing/sample-7180.eml,phishing,30,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Reply with the DONATION CODE
+phishing/sample-7186.eml,phishing,30,Suspicious - review carefully,DKIM failed,phishing@pot Jetzt TEMU Retouren-Paletten gewinnen – inkl. gratis Versand!
+phishing/sample-7194.eml,phishing,15,Low risk,No DKIM signature,"phishing@pot, Endurance Auto Protection: Get your free quote and start Saving today , Mon, 23 Jun 2025 20:38:01 +0000"
+phishing/sample-7201.eml,phishing,10,Low risk,No DKIM signature,72 % Rabatt lauft bald ab: Jetzt verlangern
+phishing/sample-721.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,Bevestig nu uw adres en betaal de verzendkosten.
+phishing/sample-7242.eml,phishing,15,Low risk,No DKIM signature,"Get Life Insurance During Life Insurance Awareness Month for $1/Da y, phishing@pot"
+phishing/sample-7250.eml,phishing,70,Likely spoofed / phishing,DMARC failed; DKIM failed; SPF soft-fail,phishing@pot ADAC-Jubiläum mit einem Auto-Notfallset feiern 09198
+phishing/sample-7267.eml,phishing,55,Likely spoofed / phishing,Brand name in display name; No DKIM signature; Missing From address; Suspicious links in the body,Bevestiging van verzending: uw bestelling is onderweg
+phishing/sample-7291.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Documento Cliente wbks4@protonmail.ch Segue para Analisar e Assinar Urgente 765838 07:21:04
+phishing/sample-7409.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Suspicious links in the body,Je energierekening was onterecht te hoog – claim tot €10.000 terug
+phishing/sample-7417.eml,phishing,35,Suspicious - review carefully,No DKIM signature; Missing From address; Suspicious links in the body,Laatste plekken in uw gemeente – check of u er nog bij kunt
+phishing/sample-7425.eml,phishing,0,Low risk,,"Ola,"
+phishing/sample-7438.eml,phishing,0,Low risk,,Requested invoice BGYSCLRRBHJ
+phishing/sample-7443.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Alerta CPF: Seu documento está em processo de suspensão por dívida fiscal! Regularize imediatamente. Protocolo: 30986583.
+phishing/sample-745.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Bonus Robocat No Deposit Required !$7500 plus 200 FS!
+phishing/sample-7451.eml,phishing,10,Low risk,,Fw: Your profile on AdultSexMeet has been approved
+phishing/sample-7458.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,"Olá, Encomenda Retida com Prazo Final."
+phishing/sample-7466.eml,phishing,50,Likely spoofed / phishing,Brand name in display name; No DKIM signature; Suspicious links in the body,Bevestiging van verzending: uw bestelling is onderweg
+phishing/sample-7474.eml,phishing,15,Low risk,Pressure / urgency language,New Login Attempt Detected – Please Review Your Account Activity
+phishing/sample-7482.eml,phishing,65,Likely spoofed / phishing,DMARC failed; DKIM failed; Pressure / urgency language,"phishing@pot, Congrats! You’ve received an Home Depot reward!"
+phishing/sample-7506.eml,phishing,15,Low risk,Pressure / urgency language,Action Required: Verify Your Information to Keep Your Wallet Active
+phishing/sample-7514.eml,phishing,30,Suspicious - review carefully,DKIM failed,"phishing@pot,Hurry up. The number of prizes to be won is limited!"
+phishing/sample-7522.eml,phishing,15,Low risk,Return-Path differs from From,Le Bitcoin vaut d ésormais plus de 100 000 $ et continue d’augmenter ! Investissez maintenant
+phishing/sample-7539.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Suspicious links in the body,"phishing@pot, Schutz abgelaufen! Heute verlangern und 95,89 % sparen!"
+phishing/sample-7770.eml,phishing,30,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,"Re: Donación de $2,000,000.00"
+phishing/sample-7785.eml,phishing,50,Likely spoofed / phishing,DMARC failed; Suspicious links in the body,Important: Ledger Security Verification Required
+phishing/sample-8014.eml,phishing,10,Low risk,,Wij verloten we meerdere AlbertHeijn c.adeaukaarten
+phishing/sample-8029.eml,phishing,25,Suspicious - review carefully,Return-Path differs from From; Pressure / urgency language,XRP dividends being released
+phishing/sample-8295.eml,phishing,10,Low risk,,You Have won an Pittsburgh 225 Piece Tool-Set __ID#KKFGD-298
+phishing/sample-8440.eml,phishing,65,Likely spoofed / phishing,DMARC failed; DKIM failed; SPF soft-fail,"phishing@pot, você chegou ao cartão Black, bem-vindo ao Bradesco Prime."
+phishing/sample-8447.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Suspicious links in the body,Exclusive Peek: The Future of Night Driving is Here!
+phishing/sample-8455.eml,phishing,55,Likely spoofed / phishing,DKIM failed; Brand name in display name; Sent from a free Microsoft 365 trial domain,Sicherheitsprüfung – Bitte bestätigen
+phishing/sample-8461.eml,phishing,10,Low risk,Suspicious links in the body,New app has been connected to your Microsoft account
+phishing/sample-8468.eml,phishing,20,Suspicious - review carefully,Suspicious links in the body,"Der effektivste Weg, um mit Bitcoiner Geld zu verdienen."
+phishing/sample-8474.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,EDEKA Einkaufsgutschein im Wert von 500 €
+phishing/sample-8482.eml,phishing,70,Likely spoofed / phishing,DMARC failed; SPF failed; No DKIM signature,Final Warning: Cloud Storage Termination Pending
+phishing/sample-8489.eml,phishing,35,Suspicious - review carefully,No DKIM signature; Suspicious links in the body; Pressure / urgency language,Get the Pre-lit Artificial Christmas Tree – Free Today Claim Your Exclusive Pre-lit Artificial Christmas Tree Gift Alert: Free Pre-lit Artificial Christmas Tree from Lowe's Today Only: Free Pre-lit Artificial Christmas Tree Lowe's Giveaway Pack Smarter – Lowe's Gift Inside Your Pre-lit Artificial Christmas Tree Is Ready Pre-lit Artificial Christmas Tree – Claim from Lowe's Lowe's Rewards You with a Pre-lit Artificial Christmas Tree
+phishing/sample-8495.eml,phishing,55,Likely spoofed / phishing,DMARC failed; No DKIM signature; Return-Path differs from From,Exklusives neues Casino-Angebot
+phishing/sample-8498.eml,phishing,10,Low risk,Pressure / urgency language,Hodl Hodl Desktop — A New Standard in Non-Custodial Bitcoin Trading
+phishing/sample-8500.eml,phishing,5,Low risk,,🎁 Ihr Bonus ist bereit zur Bestätigung – Sichern Sie sich €250 + 150 Freispiele im Qbet Casino!
+phishing/sample-8503.eml,phishing,25,Suspicious - review carefully,SPF soft-fail; No DKIM signature,Jetzt haben Sie die Chance einen €500 Netto-Guitschein zugewinnen!
+phishing/sample-8509.eml,phishing,25,Suspicious - review carefully,Pressure / urgency language,"+100 Free Spins, Instant Access"
+phishing/sample-8515.eml,phishing,15,Low risk,Suspicious links in the body,MUST SEE: Stops Cancer In Its Tracks
+phishing/sample-8521.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Suspicious links in the body,⚠️ Ihr McAfee-Schutz ist ABGELAUFEN – Geräte JETZT ungeschützt!
+phishing/sample-8528.eml,phishing,30,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Convite VIP American Express Centurion Black liberado para processamento. Código: 51857913
+phishing/sample-8536.eml,phishing,80,Likely spoofed / phishing,DMARC failed; Reply-To differs from From; No DKIM signature; Suspicious links in the body,"ALERTE : Votre virement de 12 369,90€ expire dans 2 heures (Action Requise)"
+phishing/sample-8537.eml,phishing,20,Suspicious - review carefully,Pressure / urgency language,Just for Loyal Members - Bath & Body Works Candle Box!__ID:#WMZC-834
+phishing/sample-8542.eml,phishing,45,Suspicious - review carefully,Reply-To differs from From; No DKIM signature; Suspicious links in the body,Ihr McAfee-Abonnement läuft ab verlängern Sie es jetzt
+phishing/sample-8546.eml,phishing,30,Suspicious - review carefully,Brand name in display name; No DKIM signature,Deine Sicherheits-PIN ist abgelaufen
+phishing/sample-8549.eml,phishing,25,Suspicious - review carefully,Pressure / urgency language,Your Reward Awaits at SkyCrown casino !
+phishing/sample-8555.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Bespaar direct op je energierekening met je eigen stroom
+phishing/sample-8563.eml,phishing,15,Low risk,Return-Path differs from From,Statement Information: ID-31665876
+phishing/sample-8579.eml,phishing,0,Low risk,,LOAN OFFER....
+phishing/sample-8585.eml,phishing,10,Low risk,No DKIM signature,[Equilíbrio Soluções Ambientais | Consultoria Ambiental] Detalhes de acesso
+phishing/sample-8591.eml,phishing,65,Likely spoofed / phishing,SPF failed; Reply-To differs from From; Return-Path differs from From,Greetings!
+phishing/sample-86.eml,phishing,45,Suspicious - review carefully,SPF failed; Sent from a free Microsoft 365 trial domain,Free Spins Ready to Play
+phishing/sample-8605.eml,phishing,5,Low risk,,Single European Girl are waiting and ready to mingle
+phishing/sample-8611.eml,phishing,25,Suspicious - review carefully,Pressure / urgency language,Free for New Casino Players
+phishing/sample-8626.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,RE: 💎 Geen storting vereist – Claim 300 GRATIS spins!
+phishing/sample-8632.eml,phishing,25,Suspicious - review carefully,Pressure / urgency language,Free for All Players! Instant Access to Dragonia Bonus
+phishing/sample-8639.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,You haven’t unlocked what’s waiting yet—go now!☕| No. NEF-182454
+phishing/sample-8872.eml,phishing,5,Low risk,,Global-E Security Disclosure
+phishing/sample-8879.eml,phishing,20,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Herzlichen Glückwunsch! Ihr Edeka-Sofortgewinn wartet
+phishing/sample-8885.eml,phishing,50,Likely spoofed / phishing,Deceptive links in the body; Reply-To differs from From,"💎 DUDE verwöhnt dich: Riesiger Bonus + Freispiele warten auf dich!✨ Starte das Jahr mit einem 300% Bonus bis zu 2.000 € + 150 Freispiele 🎰🔓 Jetzt freischalten, bevor es abläuft!🎁"
+phishing/sample-8891.eml,phishing,5,Low risk,,"💳 Votre paiement de 1 069,72 € en attente — confirmation requise"
+phishing/sample-8898.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"🎉 New Games, New Bonuses – Only at Magnetic slots casino !"
+phishing/sample-9050.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,Exclusive Offer Inside: 200 Free Spins for New Players at Titan Spins!
+phishing/sample-9052.eml,phishing,0,Low risk,,Bom dia
+phishing/sample-9057.eml,phishing,50,Likely spoofed / phishing,Deceptive links in the body; Reply-To differs from From,Você está escolhendo o caminho errado.
+phishing/sample-9059.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,100% bis zu 500€ + 200 Freispiele — Jetzt groß gewinnen 🎰🔥
+phishing/sample-9063.eml,phishing,60,Likely spoofed / phishing,DMARC failed; SPF soft-fail; No DKIM signature,ATTENTION DEAR BENEFICIARY!
+phishing/sample-9065.eml,phishing,5,Low risk,,Endlich keine Nackenschmerzen mehr? 💤
+phishing/sample-907.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus!
+phishing/sample-9071.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Pressure / urgency language,🎉 Activate Your 3 Months FREE IPTV Access Now
+phishing/sample-9076.eml,phishing,5,Low risk,,✅ Confirmation requise : votre kit d’urgence gratuit est prêt
+phishing/sample-9078.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,"Check your Account – Safecasino - Up to £2,250 Welcome Package in BONUSES"
+phishing/sample-9082.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,Dit is niet voor elke man...
+phishing/sample-9084.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,Jetzt spielen & Dudespin Bonus sichern🎁 🎈
+phishing/sample-9089.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"Sie haben einen Gewinn von €****.*9 erzielt, und wir haben mehrfach versucht, Sie zu kontaktieren. Warten Sie nicht länger!"
+phishing/sample-9090.eml,phishing,15,Low risk,,Acknowledgment of Your Order: SB4MMQ - Confirmation #96256
+phishing/sample-9095.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,No Deposit Required. Play for Free and Win for Real!
+phishing/sample-9097.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Acesso exclusivo Amex Black aprovado. ID: 208186376
+phishing/sample-9100.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,🎁 300 GRATISFAHRTEN erwarten dich!
+phishing/sample-9102.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"Sie haben €_,_____ auf Ihr Konto erhalten. Bitte bestätigen Sie Ihre Angaben."
+phishing/sample-9107.eml,phishing,45,Suspicious - review carefully,Deceptive links in the body; Pressure / urgency language,Urgent Update required on your Mashreq Account
+phishing/sample-9109.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,Unbelievable +250 FREE SPINS Welcome Bonus!
+phishing/sample-9113.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,Wir haben eine Überraschung auf Ihrem Konto hinterlassen... 🎁
+phishing/sample-9115.eml,phishing,5,Low risk,,New Ledger Live Update
+phishing/sample-912.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus!
+phishing/sample-9121.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,Claim your bonus now
+phishing/sample-9126.eml,phishing,5,Low risk,,✓ Keine Anzahlung erforderlich
+phishing/sample-9128.eml,phishing,50,Likely spoofed / phishing,Deceptive links in the body; Reply-To differs from From,🎁 Bonus ohne Einzahlung + 125 % Bonus bis zu 1500 € + 150 Freispiele
+phishing/sample-9132.eml,phishing,5,Low risk,,53-yr-old man pulls out steel-hard boners using this unusual kid's toy...
+phishing/sample-9134.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,🎁 300 GRATISFAHRTEN erwarten dich!
+phishing/sample-9139.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,No Deposit Required. Play for Free and Win for Real!
+phishing/sample-9140.eml,phishing,20,Suspicious - review carefully,Pressure / urgency language,Urgent Update required on your NBF Account
+phishing/sample-9145.eml,phishing,15,Low risk,Sent from a free Microsoft 365 trial domain,Important: Verify Device Update Safely
+phishing/sample-9147.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Re:Your Inheritance Is Ready
+phishing/sample-9151.eml,phishing,45,Suspicious - review carefully,Brand name in display name; No DKIM signature; Missing From address,"Someone tried to Iog in To Your Account, User lD : phishing@pot"
+phishing/sample-9153.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,📺 Accès Premium : +27 000 Chaînes en 4K ! 🔥 Offre Limitée
+phishing/sample-9158.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Oi! Passando aqui pra falar de entrega Queremos garantir que seu pacote chegue no endereço certo sem nenhum problema — ID: 649368405
+phishing/sample-916.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus!
+phishing/sample-9164.eml,phishing,70,Likely spoofed / phishing,SPF failed; Reply-To differs from From; No DKIM signature; Return-Path differs from From,Gewinnen Sie Testpaket im Gesamtwert von 250€
+phishing/sample-9166.eml,phishing,15,Low risk,,Your S5BK9L Renewal is Confirmed - Thank You!
+phishing/sample-9170.eml,phishing,5,Low risk,,🔥 Jetzt spielen & Dudespin Bonus sichern
+phishing/sample-9172.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,🔥 100% bis 750€ + 200 Freispiele – Nur heute verfügbar! 💸
+phishing/sample-9177.eml,phishing,40,Suspicious - review carefully,DMARC failed,"Your 10,000 USD demo account is ready."
+phishing/sample-9179.eml,phishing,5,Low risk,,Protégez vos fichiers en ajoutant de l'espace.
+phishing/sample-9183.eml,phishing,25,Suspicious - review carefully,Brand name in display name,Mail De-activation Request In Progress for phishing@pot
+phishing/sample-9185.eml,phishing,0,Low risk,,Your balance has been replenished +26637$
+phishing/sample-919.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus!
+phishing/sample-9191.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Você tem um convite American Express aguardando confirmação - ID: 100894055
+phishing/sample-9193.eml,phishing,10,Low risk,,Is your home title really safe? Find out
+phishing/sample-9196.eml,phishing,75,Likely spoofed / phishing,DMARC failed; SPF failed; DKIM failed,"Rodrigo F P, desbloqueie sua conta BB."
+phishing/sample-9198.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,⚠️ Ihr Gerät ist in Gefahr — Jetzt scannen
+phishing/sample-92.eml,phishing,0,Low risk,,Crédito IR Liberado - maHSkh0WLRUIpDf6t
+phishing/sample-9201.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Votre solde CPF a changé de règles d’utilisation
+phishing/sample-9203.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,⚡ Instant IPTV Access – All Sports & Movies in 4K UHD
+phishing/sample-9205.eml,phishing,10,Low risk,,Reviewing Claims Related to Video Game Addiction
+phishing/sample-9208.eml,phishing,5,Low risk,,💰 Félicitations ! Réclamez votre bonus de 2 000 € + 250 tours gratuits 🚀
+phishing/sample-921.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus!
+phishing/sample-9211.eml,phishing,5,Low risk,,Bestätigung Deine Gewinnchance auf das Samsung S25 Ultra + 1.000€
+phishing/sample-9214.eml,phishing,15,Low risk,,Confirmation of Your Renewal: MPLXYKOX is Now Active
+phishing/sample-9216.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,⚽ Don't miss the kick-off! Watch in 4K (Free Trial inside)
+phishing/sample-9220.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Problema detectado na sua declaração de IR - ID: 451902308
+phishing/sample-9222.eml,phishing,70,Likely spoofed / phishing,SPF failed; Reply-To differs from From; No DKIM signature; Return-Path differs from From,🚗 Herzlichen Glückwunsch! Du bist im Mercedes-Finale
+phishing/sample-9227.eml,phishing,15,Low risk,Suspicious links in the body,"WELCOME BONUS $750+ 100 Chances to win $1,000,000!"
+phishing/sample-9229.eml,phishing,10,Low risk,Suspicious links in the body,_YOUR _PECIAL_KETO_OFFER_
+phishing/sample-9233.eml,phishing,45,Suspicious - review carefully,Reply-To differs from From; No DKIM signature; Return-Path differs from From,Spray-X wirkt schneller als andere Aphrodisiaka!
+phishing/sample-9235.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,350% bis zu 2.500€ + 250 Freispiele – Traust du dich? 🎰🕯️
+phishing/sample-924.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus!
+phishing/sample-9241.eml,phishing,15,Low risk,Return-Path differs from From,Annoucement
+phishing/sample-9246.eml,phishing,35,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Bradesco: Convite American Express com benefícios exclusivos - Protocolo: 172718870
+phishing/sample-9248.eml,phishing,60,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From; Suspicious links in the body,Je foto's worden vanavond verwijderd. Nc
+phishing/sample-9252.eml,phishing,5,Low risk,,Letzte Chance: Sichern Sie sich Ihren 8000 € Bonus bei Mr Punter
+phishing/sample-9254.eml,phishing,35,Suspicious - review carefully,No DKIM signature; Return-Path differs from From; Pressure / urgency language,You haven’t accepted your bonus yet—still available Number: OE-909DE
+phishing/sample-9259.eml,phishing,0,Low risk,,Payment Not Processed
+phishing/sample-9260.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Pendência de pedágio identificada! regularize antes da multa | Pendência de pagamento de pedágio! verifique seu débito
+phishing/sample-9265.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,"Copa 2026: Oportunidade de prêmio no valor de R$ 100.000,00 — ID: 463304608"
+phishing/sample-9267.eml,phishing,10,Low risk,,A More Comprehensive Approach to Weight Loss (100% Online).
+phishing/sample-9271.eml,phishing,5,Low risk,,Herzlichen Glückwunsch! €12.500 wurden deinem FamBet-Konto gutgeschrieben 🎉
+phishing/sample-9273.eml,phishing,10,Low risk,,Your wаllet hаs failed the Update
+phishing/sample-9278.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,Play Now with 150 Free Spins!
+phishing/sample-928.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus!
+phishing/sample-9284.eml,phishing,5,Low risk,,Herzlichen Glückwunsch! €12.500 wurden deinem FamBet-Konto gutgeschrieben 🎉
+phishing/sample-9286.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,🎰 Schalte deinen LuckyGem Bonus frei – 400% + 100 Freispiele warten auf dich
+phishing/sample-9290.eml,phishing,60,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From; Suspicious links in the body,Je foto's worden vanavond verwijderd. nU
+phishing/sample-9292.eml,phishing,10,Low risk,,Limited Time Offer: Save on Replacement Windows!
+phishing/sample-9297.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,🎰 Schalte deinen LuckyGem Bonus frei – 400% + 100 Freispiele warten auf dich
+phishing/sample-9299.eml,phishing,5,Low risk,,Sie haben 350 Freispiele ohne Einzahlung erhalten 🎰
+phishing/sample-9302.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Alerta: débito de pedágio identificado no sistema - ID: 13978342
+phishing/sample-9304.eml,phishing,10,Low risk,,RFK Jr set to EXPOSE the truth behind the COVID JAB .
+phishing/sample-9309.eml,phishing,45,Suspicious - review carefully,Reply-To differs from From; No DKIM signature; Return-Path differs from From,Laat je stem horen en win mooie prijzen
+phishing/sample-9310.eml,phishing,60,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From; Suspicious links in the body,57 Uploads gepauzeerd: Opslag vol - 11 maart 2026
+phishing/sample-9315.eml,phishing,0,Low risk,,"🎁rodrigo-f-p,Free| I’m sure you’ll love it too"
+phishing/sample-9317.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,150 Freispiele + 300% Boost – Jetzt sichern! 🔥🔥
+phishing/sample-9321.eml,phishing,35,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Pendência fiscal detectada - evite suspensão do CPF - Ref: 95710311
+phishing/sample-9323.eml,phishing,5,Low risk,,Request for Completion – Transaction 3318-XZ-1370
+phishing/sample-9328.eml,phishing,35,Suspicious - review carefully,No DKIM signature; Return-Path differs from From; Pressure / urgency language,РAYMENT FAILEٖD: Your ٖDevice Is Now UNРROTECTEٖD #CASE-846USNFDV
+phishing/sample-933.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus!
+phishing/sample-9334.eml,phishing,60,Likely spoofed / phishing,Reply-To differs from From; No DKIM signature; Return-Path differs from From; Suspicious links in the body,Je foto's worden vanavond verwijderd. Xp
+phishing/sample-9336.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,Willkommensbonus von 300% bis zu 2.000€ + 150 Freispielen ein! 👑
+phishing/sample-9340.eml,phishing,10,Low risk,,Fw: Bon dia. Let's try to speak:-) My Sir adventurous! wish to meet me?
+phishing/sample-9342.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,300€ Bonus + 50 Freispiele — Starte jetzt 🎰🔥
+phishing/sample-9347.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,💎 300% Bonus + 300 Freispiele – ab nur 20€ Einzahlung
+phishing/sample-9349.eml,phishing,35,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Seu veículo possui pedágio não quitado - regularize já - ID: 26147327
+phishing/sample-9353.eml,phishing,5,Low risk,,✅ Confirmation requise : votre kit d’urgence gratuit est prêt
+phishing/sample-9355.eml,phishing,0,Low risk,,[MailmanDetonate/SolanaProgram-8091505] Solana Microgrant Results: SOL Grant Activated (Discussion #7)
+phishing/sample-936.eml,phishing,25,Suspicious - review carefully,DKIM failed,BLOQUEAMOS UM ACESSO SUSPEITO - PROTOCOLO: 774548185
+phishing/sample-9361.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,⌛nur heute für dich
+phishing/sample-9366.eml,phishing,5,Low risk,,🎁 Ihr VIP-Geschenk: 2000 € + 100 Freispiele (heute)
+phishing/sample-9368.eml,phishing,5,Low risk,,🎉Sie haben gewonnen! Sichern Sie sich Ihren Bonus von 1.000 €!
+phishing/sample-9372.eml,phishing,5,Low risk,,"Sie haben €_,_____ auf Ihr Konto erhalten. Bitte bestätigen Sie Ihre Angaben."
+phishing/sample-9374.eml,phishing,5,Low risk,,Sie erhalten 5500 € völlig kostenlos...
+phishing/sample-9379.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,Mix 400% up to $ 2000 +150 FREE SPINS!🎰🎉Mix 400% up to $ 2000 +150 FREE SPINS!🎰🎉
+phishing/sample-9380.eml,phishing,5,Low risk,,Tule mestariksi: Hallitse kehitystäsi.
+phishing/sample-9385.eml,phishing,10,Low risk,,Fw: hi;) Is all standard?
+phishing/sample-9387.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,⚽ Don't miss the kick-off! Watch in 4K (Free Trial inside)
+phishing/sample-9391.eml,phishing,5,Low risk,,"Letzter Schritt, um 4500€ + 350 Freispiele zu erhalten 👇"
+phishing/sample-9393.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Pedágio não pago: sua placa foi identificada no sistema - ID: 557498250
+phishing/sample-9398.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Você tem um convite American Express aguardando confirmação - ID: 662771765
+phishing/sample-94.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim your Casino Welcome Bonus Now!
+phishing/sample-9403.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,🎉 Activate Your 3 Months FREE IPTV Access Now
+phishing/sample-9405.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Passagem registrada sem pagamento - regularize seu pedágio - ID: 75677213
+phishing/sample-941.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Free 200 FREE SPINS Welcome Bonus!
+phishing/sample-9411.eml,phishing,10,Low risk,,Re: Seu espaço de armazenamento na nuvem pode estar quase cheio. Atualize agora 23/02/2026…_ _ID# 9703#5IW9-GX1Z-DUEU
+phishing/sample-9416.eml,phishing,25,Suspicious - review carefully,DKIM failed,"""Upgrade Your Sleep Game with Luxurious, Self-Cleaning Sheets"" ."
+phishing/sample-9418.eml,phishing,10,Low risk,,"Fw: Someone tried to Iog in To Your Account, User lD : merciayanmact"
+phishing/sample-9422.eml,phishing,10,Low risk,,Helping Guys Get It Up
+phishing/sample-9424.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Pressure / urgency language,💰 Claim Your HolyLuck Casino Rewards Today
+phishing/sample-9429.eml,phishing,10,Low risk,,Fw: bona jorno;) my worthy sir lively! How do u like it here?
+phishing/sample-9430.eml,phishing,35,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Aviso urgente: Irregularidade cadastral detectada. Bloqueio de serviços em andamento. | Status crítico: Seu CPF está na lista de pendências da Receita Federal.
+phishing/sample-9435.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,Colaboração Empresarial com Base no Brasil
+phishing/sample-9437.eml,phishing,25,Suspicious - review carefully,DKIM failed,Say Goodbye to Bulky Layers — This Vest Does It All .
+phishing/sample-9441.eml,phishing,10,Low risk,,Why Men Are Switching to This 3-in-1 Formula .
+phishing/sample-9443.eml,phishing,10,Low risk,,Service Termination Notice
+phishing/sample-9448.eml,phishing,10,Low risk,,ACTION REQUIRED: Norton subscription terminated .
+phishing/sample-945.eml,phishing,80,Likely spoofed / phishing,SPF failed; Deceptive links in the body; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Welcome Package Now!
+phishing/sample-9454.eml,phishing,20,Suspicious - review carefully,No DKIM signature,"Cartão American Express Bradesco: Limite aprovado de R$ 80.000,00 - ID: 64894907"
+phishing/sample-9456.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Pressure / urgency language,💰 Claim Your HolyLuck Casino Rewards Today
+phishing/sample-9460.eml,phishing,25,Suspicious - review carefully,DKIM failed,These drivers are saving $500+—see how
+phishing/sample-9462.eml,phishing,10,Low risk,,Fw: FOR YOUR ATTENTION
+phishing/sample-9467.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,Jemand hat gerade 1.000 Pfund gewonnen… 👀💰
+phishing/sample-9469.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,Jemand hat gerade 1.000 Pfund gewonnen… 👀💰
+phishing/sample-9473.eml,phishing,20,Suspicious - review carefully,Pressure / urgency language,"Fw: Tick Tock, Your Reward Is Inside"
+phishing/sample-9475.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"Letzter Schritt, um 4500€ + 350 Freispiele zu erhalten 👇"
+phishing/sample-948.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim Your Welcome Package Now!
+phishing/sample-9481.eml,phishing,10,Low risk,,No Payments for 12 Months*
+phishing/sample-9486.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,SpinRise bietet Ihnen erstklassiges Casino-Spiel
+phishing/sample-9488.eml,phishing,30,Suspicious - review carefully,DKIM failed,$50 In + $30 Back = $20 Membership
+phishing/sample-9492.eml,phishing,5,Low risk,,💸 Votre 5 000€ est prêt — confirmation requise
+phishing/sample-9499.eml,phishing,5,Low risk,,"💸 1 501,72 € en attente — action requise aujourd’hui"
+phishing/sample-9504.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,⏰ You haven’t claimed what’s yours yet—ready? (KVV-060039)
+phishing/sample-9506.eml,phishing,15,Low risk,Suspicious links in the body,Play & Win – Limited Time Only!
+phishing/sample-9510.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,PROTECTION DISABLED – Your Norton Subscription Has Expired #CASE-247USBRNY
+phishing/sample-9512.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,Australia’s Players Are Discovering SafeCasino
+phishing/sample-9517.eml,phishing,5,Low risk,,Erhalten Sie 5.555 EUR ohne Einzahlung und 257 Freispiele!
+phishing/sample-9519.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,Re:bonus
+phishing/sample-9523.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,🎰Riesiger 600% Bonus + 350 Freispiele 💵
+phishing/sample-9525.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,🎰Riesiger 600% Bonus + 350 Freispiele 💵
+phishing/sample-9527.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,🎰Riesiger 600% Bonus + 350 Freispiele 💵
+phishing/sample-953.eml,phishing,60,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain,"Claim free — no deposit, no catch ✅"
+phishing/sample-9531.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,Your Payout Verification Is Ready – Check Your Account and Claim Your Winnings!
+phishing/sample-9533.eml,phishing,10,Low risk,,UnitedHealthcare Exclusive Reward
+phishing/sample-9536.eml,phishing,10,Low risk,,How Much Could You Be Eligible For? View Your Estimate
+phishing/sample-9538.eml,phishing,15,Low risk,,UnitedHealthcare Wellness Deal
+phishing/sample-954.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim je 50 Gratis Spins + €10 Gratis Chip!
+phishing/sample-9542.eml,phishing,35,Suspicious - review carefully,No DKIM signature; Return-Path differs from From; Pressure / urgency language,PAYMENT FAILED: Your Device Is Now UNPROTECTED #CASE-470USADLS
+phishing/sample-9544.eml,phishing,45,Suspicious - review carefully,Reply-To differs from From; No DKIM signature; Return-Path differs from From,Nur 2 Minuten: Sichern Sie sich Ihren Coca-Cola Jahresvorrat!
+phishing/sample-9546.eml,phishing,10,Low risk,,New windows and easy payments
+phishing/sample-9549.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,1000€ + 200 Freispiele warten auf Sie 🍀
+phishing/sample-9550.eml,phishing,15,Low risk,,New 2025 Auto Discounts Just Dropped
+phishing/sample-9555.eml,phishing,25,Suspicious - review carefully,DKIM failed,Slash Your Car Insurance in 60 Seconds – Start Now
+phishing/sample-9557.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Última chamada: Pendências encontradas em sua declaração de renda. Regularize agora. | Status crítico: Seu CPF está na lista de pendências da Receita Federal.
+phishing/sample-9561.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,🎰 𝑩𝒐̂𝒏𝒖𝒔 𝒅𝒆 𝑩𝒐𝒂𝒔-𝑽𝒊𝒏𝒅𝒂𝒔 𝒅𝒆 𝟏𝟓𝟎% + 𝟓𝟎𝟎 𝑮𝒊𝒓𝒐𝒔 𝑮𝒓𝒂́𝒕𝒊𝒔.ᐟ
+phishing/sample-9563.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,We Opened One of the Boxes — You Won’t Believe What’s Inside phishing@pot | No. QFT-207645
+phishing/sample-9568.eml,phishing,5,Low risk,,🔧 Votre Ensemble Parkside – 3 Pièces vous attend — rodrigo-f-p@hotmail.com 🎁
+phishing/sample-957.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,"Claim up to A$20,000 + 500 Free Spins"
+phishing/sample-9574.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,"Ozalyn – das Abnehm-Produkt, das die komplette Jury überzeugt hat"
+phishing/sample-9576.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"🤑 4000,00 € wurden Ihrem Konto gutgeschrieben, prüfen Sie es jetzt!💰💰"
+phishing/sample-9580.eml,phishing,25,Suspicious - review carefully,Return-Path differs from From; Pressure / urgency language,Verify your Trust Wallet
+phishing/sample-9582.eml,phishing,20,Suspicious - review carefully,No DKIM signature; Pressure / urgency language,Market Rotex Online For All Spamming Tools
+phishing/sample-9587.eml,phishing,30,Suspicious - review carefully,DKIM failed,Gift Alert: These Sheets Are Selling Out Again .
+phishing/sample-9589.eml,phishing,15,Low risk,No DKIM signature,Easy on Your Eyes and Easy on Your Wallet
+phishing/sample-9593.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,Free for All Players! Instant Access to Dragonia Bonus
+phishing/sample-9595.eml,phishing,50,Likely spoofed / phishing,DMARC failed; Return-Path differs from From,"""Rekindling Memories: Let's Catch Up!"""
+phishing/sample-96.eml,phishing,45,Suspicious - review carefully,Reply-To differs from From; No DKIM signature; Return-Path differs from From,• Jouw mening is €500 waard bij Lidl!
+phishing/sample-9600.eml,phishing,15,Low risk,No DKIM signature,"The most premium, discreet, and affordable hearing aids that everyone is talking about"
+phishing/sample-9605.eml,phishing,15,Low risk,No DKIM signature,Stop home title thieves before they strike
+phishing/sample-9607.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,"claim of $2,500,000"
+phishing/sample-9611.eml,phishing,45,Suspicious - review carefully,Reply-To differs from From; Brand name in display name,"Federal Bureau Of Investigation FBI. Washington, D.C."
+phishing/sample-9613.eml,phishing,5,Low risk,,Why this common breakfast drink = catheter in your future
+phishing/sample-9618.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,
+phishing/sample-962.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim your 300% Match Bonus up to $8250 and + 525 Free Spins Now
+phishing/sample-9624.eml,phishing,10,Low risk,,Bannon YouTube ban lifted [Truth about COVID finally EXPOSED] .
+phishing/sample-9626.eml,phishing,10,Low risk,,Home Warranty: A Smart Investment for Every Homeowner .
+phishing/sample-9630.eml,phishing,10,Low risk,,Many Americans are burdened with unwanted timeshares
+phishing/sample-9632.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,today can be your lucky day
+phishing/sample-9637.eml,phishing,15,Low risk,,Is GLP-1 Right for You? Take the Quiz .
+phishing/sample-9639.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,350% bis zu 2.500€ + 250 Freispiele – Traust du dich? 🎰🕯️
+phishing/sample-9643.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"Sie haben €_,_____ auf Ihr Konto erhalten. Bitte bestätigen Sie Ihre Angaben."
+phishing/sample-9645.eml,phishing,20,Suspicious - review carefully,No DKIM signature,Você tem um convite American Express aguardando confirmação - ID: 07736734
+phishing/sample-965.eml,phishing,70,Likely spoofed / phishing,SPF failed; DKIM failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim your 50 Free Spins: Golden Tiger 12 Masks
+phishing/sample-9651.eml,phishing,10,Low risk,Pressure / urgency language,Congratulations
+phishing/sample-9656.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,🎈Sichern Sie sich 3500 € + 250 Freispiele🎰
+phishing/sample-9658.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"Sie haben €_,_____ auf Ihr Konto erhalten. Bitte bestätigen Sie Ihre Angaben."
+phishing/sample-9662.eml,phishing,75,Likely spoofed / phishing,DMARC failed; SPF failed; DKIM failed,"Rodrigo F P, desbloqueie sua conta BB."
+phishing/sample-9664.eml,phishing,5,Low risk,,"1 562,48 € disponibles — confirmation requise"
+phishing/sample-9669.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,Unbelievable 125% Bonus + 100 FREE Spins!
+phishing/sample-9670.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"Sie haben €_,_____ auf Ihr Konto erhalten. Bitte bestätigen Sie Ihre Angaben."
+phishing/sample-9675.eml,phishing,25,Suspicious - review carefully,Suspicious links in the body; Pressure / urgency language,250 Welcome Free Spins Bonus PENDING IN YOUR ACCOUNT
+phishing/sample-9677.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,🎁 300 GRATISFAHRTEN erwarten dich!
+phishing/sample-9681.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,💰 Schalte dein Willkommenspaket frei: bis zu 2.000 € Bonus + 150 Freispiele Spam
+phishing/sample-9683.eml,phishing,25,Suspicious - review carefully,Brand name in display name,⚠️ LETZTER HINWEIS: Dateilöschung geplant ⚠️
+phishing/sample-9688.eml,phishing,25,Suspicious - review carefully,DKIM failed,Minhas Proteções: sua carteira digital de produtos no app Bradesco Seguros
+phishing/sample-969.eml,phishing,85,Likely spoofed / phishing,DMARC failed; Reply-To differs from From; No DKIM signature; Return-Path differs from From; Suspicious links in the body,Gluckwunsch! Jetzt Gewinndaten eintragen🎊
+phishing/sample-9694.eml,phishing,35,Suspicious - review carefully,No DKIM signature; Return-Path differs from From; Pressure / urgency language,🎉Final Notice: Your COSTCO Reward Expires Tonight ⏳🎁 | - UI-yqx67
+phishing/sample-9696.eml,phishing,45,Suspicious - review carefully,Reply-To differs from From; No DKIM signature; Return-Path differs from From,🚆 Reis gratis door Nederland – claim je OV-kaart!
+phishing/sample-970.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim your Casino Welcome Bonus Now
+phishing/sample-9701.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Your reward is still unclaimed ⏳ | - KV-orm94
+phishing/sample-9706.eml,phishing,0,Low risk,,[ Crédito em Conta] - Liberação: RFM9a8e3gJbUAJru585
+phishing/sample-9708.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Pressure / urgency language,🎉 Claim Your 400% Mega Bonus + 100 Free Spins 🎁 Limited Time Only!
+phishing/sample-9712.eml,phishing,5,Low risk,,Regroupez vos crédits et respirez financièrement
+phishing/sample-9714.eml,phishing,5,Low risk,,"Starte mit einem starken Willkommenspaket: 100% bis zu 3500€ + 200 Freispiele, um deine Chancen zu erhöhen!"
+phishing/sample-9719.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Pressure / urgency language,🔥 Claim Your 400% Mega Bonus + 100 Free Spins – Limited Time Only!
+phishing/sample-9720.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,200% bis zu 2.000€ + 200 Freispiele — Werde zum König 👑🔥
+phishing/sample-9725.eml,phishing,10,Low risk,,Easy installation in seconds
+phishing/sample-9727.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"🤑 4000,00 € wurden Ihrem Konto gutgeschrieben, prüfen Sie es jetzt!💰💰"
+phishing/sample-9731.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Aviso fiscal urgente - divergência identificada - Ref: 22926890
+phishing/sample-9733.eml,phishing,15,Low risk,No DKIM signature,Bloqueamos sua conta! Suas fotos e vídeos serão excluídos hoje.
+phishing/sample-9738.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Convite limitado para o cartão mais exclusivo do mercado. Protocolo: 90781382.
+phishing/sample-974.eml,phishing,55,Likely spoofed / phishing,SPF failed; Sent from a free Microsoft 365 trial domain; Pressure / urgency language,Claim your bonus and free spins now
+phishing/sample-9744.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,💎 Exklusiver 500% Bonus für Sie
+phishing/sample-9746.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,Ihre Auszahlung von 1.000 € kann bestätigt werden 💶
+phishing/sample-9750.eml,phishing,15,Low risk,No DKIM signature,Get the Best Home Insurance Rates in Your Area!
+phishing/sample-9752.eml,phishing,5,Low risk,,This is an automated notice.
+phishing/sample-9757.eml,phishing,15,Low risk,No DKIM signature,Smart Homeowners Save More – Will You?
+phishing/sample-9759.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,rodrigo-f-p@hotmail.com Beherrsche das Casino mit 1.000 £! 🎰
+phishing/sample-9763.eml,phishing,5,Low risk,,"💸 1 501,72 € en attente — action requise aujourd’hui"
+phishing/sample-9765.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"Sie haben €_,_____ auf Ihr Konto erhalten. Bitte bestätigen Sie Ihre Angaben."
+phishing/sample-977.eml,phishing,5,Low risk,,Complete Verification
+phishing/sample-9771.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"Sie haben €_,_____ auf Ihr Konto erhalten. Bitte bestätigen Sie Ihre Angaben."
+phishing/sample-9776.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Pressure / urgency language,💎 Your gift is waiting: €250 bonus + 100 free spins 🎲 No deposit required!
+phishing/sample-9778.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,Kurze Information zu Ihrer Anmeldung
+phishing/sample-9782.eml,phishing,20,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,Herzlichen Glückwunsch! Ihr Edeka-Sofortgewinn wartet
+phishing/sample-9784.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,-
+phishing/sample-9789.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,Ihre Auszahlung von 1.000 € kann bestätigt werden 💶
+phishing/sample-9790.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"Sie haben €_,_____ auf Ihr Konto erhalten. Bitte bestätigen Sie Ihre Angaben."
+phishing/sample-9795.eml,phishing,25,Suspicious - review carefully,SPF soft-fail,[Action Needed] Revise Payment Information - June 15 2023 04:54:12 AM
+phishing/sample-9797.eml,phishing,10,Low risk,,"New Windows, BIG Impact"
+phishing/sample-9800.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"Sie haben €_,_____ auf Ihr Konto erhalten. Bitte bestätigen Sie Ihre Angaben."
+phishing/sample-9802.eml,phishing,15,Low risk,No DKIM signature,There’s a Savings Offer With Your Name On It
+phishing/sample-9807.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"Sie haben €_,_____ auf Ihr Konto erhalten. Bitte bestätigen Sie Ihre Angaben."
+phishing/sample-9809.eml,phishing,10,Low risk,,Protect Your Budget with a Home Warranty. Save $200. Limited Time
+phishing/sample-9813.eml,phishing,15,Low risk,No DKIM signature,One quick step to help secure your home title
+phishing/sample-9815.eml,phishing,15,Low risk,No DKIM signature,Say Goodbye to Your Old Tub
+phishing/sample-982.eml,phishing,65,Likely spoofed / phishing,SPF failed; Brand name in display name; Sent from a free Microsoft 365 trial domain,"Complete a quick 3-question survey to claim $1,000 via PayPal"
+phishing/sample-9821.eml,phishing,10,Low risk,,Immediate verification required
+phishing/sample-9826.eml,phishing,30,Suspicious - review carefully,SPF soft-fail; Return-Path differs from From,Mit etwas Glück können Sie einen Gutschein für die Deutsche Bahn im Wert von 100 Euro gewinnen!!
+phishing/sample-9828.eml,phishing,45,Suspicious - review carefully,Reply-To differs from From; No DKIM signature; Return-Path differs from From,💌 Waarom reageer je niet?
+phishing/sample-9832.eml,phishing,10,Low risk,No DKIM signature,Letzte Chance: Bestätigen Sie jetzt & gewinnen Sie ein iPhone 17 Pro!
+phishing/sample-9834.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,350% bis zu 2.500€ + 250 Freispiele – Traust du dich? 🎰🕯️
+phishing/sample-9839.eml,phishing,35,Suspicious - review carefully,No DKIM signature; Return-Path differs from From; Pressure / urgency language,Your photos and videos could be at risk without enough storage. (XKS-048708)
+phishing/sample-9840.eml,phishing,0,Low risk,,_hurry_up_!_Rewards_have_arrived!_
+phishing/sample-9845.eml,phishing,15,Low risk,No DKIM signature,UnitedHealthcare Wellness Bonus
+phishing/sample-9847.eml,phishing,15,Low risk,No DKIM signature,Transform your home with the window replacement offer of the season
+phishing/sample-9851.eml,phishing,10,Low risk,Pressure / urgency language,Active or new accounts can claim XRP
+phishing/sample-9853.eml,phishing,15,Low risk,No DKIM signature,Home Title Lock: protection for your biggest asset
+phishing/sample-9858.eml,phishing,15,Low risk,Suspicious links in the body,Exclusive offer - play here. Please Check Your Account
+phishing/sample-986.eml,phishing,65,Likely spoofed / phishing,SPF failed; Brand name in display name; Sent from a free Microsoft 365 trial domain,"Complete a quick 3-question survey to claim $1,000 via PayPal"
+phishing/sample-9864.eml,phishing,15,Low risk,No DKIM signature,A clinician-guided path to real progress
+phishing/sample-9866.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,🍫 Gewinne jetzt ein exklusives Kinder-Überraschungspaket!
+phishing/sample-9870.eml,phishing,30,Suspicious - review carefully,DKIM failed,$50 In + $30 Back = $20 Membership
+phishing/sample-9872.eml,phishing,15,Low risk,No DKIM signature,Be Your Smoothest Self with LaserAway✨
+phishing/sample-9877.eml,phishing,15,Low risk,No DKIM signature,Upgrade Your Bath—We’ll Cover Installation*
+phishing/sample-9879.eml,phishing,15,Low risk,No DKIM signature,"[username], your free information kit... details inside"
+phishing/sample-9883.eml,phishing,10,Low risk,,Online prescription for ED Health
+phishing/sample-9885.eml,phishing,30,Suspicious - review carefully,DKIM failed,Important: Your Renewal for EJCUCYS Has Been Received
+phishing/sample-9887.eml,phishing,35,Suspicious - review carefully,No DKIM signature; Return-Path differs from From; Pressure / urgency language,Alert: Critical Security Risk Detected – Act Now or Lose Protection Ref: XPSL291086
+phishing/sample-989.eml,phishing,20,Suspicious - review carefully,Brand name in display name,Compliance update: agreement acceptance required
+phishing/sample-9891.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,🍫 Gewinne jetzt ein exklusives Kinder-Überraschungspaket!
+phishing/sample-9893.eml,phishing,25,Suspicious - review carefully,DKIM failed,💥Last Chance💥This offer expires today
+phishing/sample-9896.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,100% bis zu 500€ + 200 Freispiele warten auf dich 💥🎰
+phishing/sample-9898.eml,phishing,20,Suspicious - review carefully,Reply-To differs from From,"phishing@pot F P, obtenez votre Coffret d’Outils Dexter 108 Pièces 🎁!"
+phishing/sample-99.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,"Copa 2026: Oportunidade de prêmio no valor de R$ 100.000,00 — ID: 373230452"
+phishing/sample-9901.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,🦁Letzter Aufruf: Zoo Leipzig Familien-Jahreskarte GEWINNEN!
+phishing/sample-9903.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,Keine Einzahlung erforderlich: Sichern Sie sich jetzt 100 Freispiele! 💸
+phishing/sample-9905.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,"Letzter Schritt, um 4500€ + 350 Freispiele zu erhalten 👇"
+phishing/sample-9908.eml,phishing,25,Suspicious - review carefully,Reply-To differs from From,Ihre Auszahlung von 1.000 € kann bestätigt werden 💶
+phishing/sample-991.eml,phishing,85,Likely spoofed / phishing,DMARC failed; Reply-To differs from From; No DKIM signature; Return-Path differs from From; Suspicious links in the body,Individuelle Prognose für schnellen Gewichtsverlust ✅🎊
+phishing/sample-9911.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,You’ve been selected for an exclusive reward⏰- EN-deh93
+phishing/sample-9914.eml,phishing,45,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Ação imediata necessária: divergência pode bloquear seu CPF - Ref: 10212910 | Alerta urgente: CPF pode ser suspenso por divergência fiscal - ID: 10212910
+phishing/sample-9916.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Sent from a free Microsoft 365 trial domain,Make_her climax 3x in 1 hour.
+phishing/sample-9920.eml,phishing,10,Low risk,,No more scrubbing chemicals or refills
+phishing/sample-9922.eml,phishing,0,Low risk,,[UPDATE REQUIRED] Update your Ledger device #322567558
+phishing/sample-9927.eml,phishing,40,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Aviso: débito de pedágio pendente em seu veículo - ID: 82982919
+phishing/sample-9929.eml,phishing,15,Low risk,No DKIM signature,Timeshare maintenance fees due just in time for the holidays?
+phishing/sample-9933.eml,phishing,65,Likely spoofed / phishing,Deceptive links in the body; DKIM failed; SPF soft-fail,phishing@pot💵𝙀𝙧𝙝𝙖𝙡𝙩𝙚𝙣 𝙎𝙞𝙚 𝙗𝙞𝙨 𝙯𝙪 1.200 € 𝙪𝙣𝙙 220 𝙁𝙧𝙚𝙞𝙨𝙥𝙞𝙚𝙡𝙚.🎉⋆.ೃ࿔*:･⋆⋆♡
+phishing/sample-9935.eml,phishing,15,Low risk,No DKIM signature,Compare Home Insurance Quotes & Save
+phishing/sample-994.eml,phishing,35,Suspicious - review carefully,Deceptive links in the body; No DKIM signature,Comunicado Oficial: Infração com pontuação grave em sua CNH. Código: 790216176
+phishing/sample-9941.eml,phishing,10,Low risk,,This financial tool has helped many seniors. Get the facts!
+phishing/sample-9946.eml,phishing,30,Suspicious - review carefully,DKIM failed,Lowest Auto Rates in Years – Check in 60 Seconds
+phishing/sample-9947.eml,phishing,15,Low risk,,A New Surprise Just Landed .
+phishing/sample-9948.eml,phishing,35,Suspicious - review carefully,Reply-To differs from From; Suspicious links in the body,💰 Dein 5.500€ Mega-Bonus wartet + 257 Freispiele GRATIS!
+phishing/sample-9955.eml,phishing,40,Suspicious - review carefully,Brand name in display name; No DKIM signature,Urgent: Your data is scheduled for deletion ⚠️
+phishing/sample-9961.eml,phishing,10,Low risk,,"Steife, schmerzende Knie? Hol dir heute Linderung"
+phishing/sample-9968.eml,phishing,35,Suspicious - review carefully,No DKIM signature; Return-Path differs from From; Pressure / urgency language,Urgent ⚠️: Secure Your Cloud Storage Now or Lose Your Data - 80-GTFMR
+phishing/sample-9974.eml,phishing,10,Low risk,,The Lions Spray enthüllt das Diät-Spray Mounjaslim
+phishing/sample-9980.eml,phishing,10,Low risk,Pressure / urgency language,Claim Your Free 400 FREE SPINS Welcome Bonus!
+phishing/sample-9985.eml,phishing,20,Suspicious - review carefully,Suspicious links in the body,60 Minutes exposes the real reason you crash after lunch
+phishing/sample-9987.eml,phishing,50,Likely spoofed / phishing,SPF failed; DKIM failed,Herzlichen Glückwunsch! €12.500 wurden deinem FamBet-Konto gutgeschrieben 🎉
+phishing/sample-9991.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Réduisez vos mensualités dès aujourd'hui ✅
+phishing/sample-9993.eml,phishing,25,Suspicious - review carefully,No DKIM signature; Return-Path differs from From,⚠️ Warning! Your Cloud Storage Is Full - 80-UXLAB
+phishing/sample-9998.eml,phishing,15,Low risk,No DKIM signature,Qualificação premium confirmada - Bradesco Principal. Código: 033886101
+phishing/sample-9999.eml,phishing,40,Suspicious - review carefully,Reply-To differs from From; No DKIM signature,Votre colis est bloqué au centre

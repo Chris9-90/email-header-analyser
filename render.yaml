@@ -1,0 +1,21 @@
+# Render Blueprint: Render reads this file to create the web service automatically.
+services:
+  - type: web
+    name: email-header-analyser
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    # One process (with threads) keeps the in-memory login lockout consistent
+    startCommand: gunicorn app:app --workers 1 --threads 4 --timeout 60 --bind 0.0.0.0:$PORT
+    healthCheckPath: /login
+    envVars:
+      - key: PRODUCTION
+        value: "1"
+      - key: SECRET_KEY
+        generateValue: true        # Render creates a strong random key
+      - key: ADMIN_USERNAME
+        sync: false                # you type these in the Render dashboard
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: ADMIN_FULL_NAME
+        sync: false

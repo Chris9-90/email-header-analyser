@@ -1,0 +1,6 @@
+Flask>=3.0
+requests>=2.31
+dnspython>=2.4
+fpdf2>=2.7
+gunicorn>=22.0   # production web server (Linux hosts such as Render); not needed on Windows
+pytest>=8.0
